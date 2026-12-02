@@ -1,0 +1,94 @@
+{
+  "gaussian_1d_weights": [
+    0.120078,
+    0.233881,
+    0.292082,
+    0.233881,
+    0.120078
+  ],
+  "zero_crossing_wavelength_axial_px": 4.905,
+  "zero_crossing_wavelength_diag_px": 5.092,
+  "spectral_samples": [
+    {
+      "wavelength_px": 36.0,
+      "freq_cyc_per_px": 0.0278,
+      "H_gauss_axial": 0.9784,
+      "H_add_axial": 0.9576,
+      "H_add_diag": 0.9576,
+      "H_sub_axial": 0.9992,
+      "H_sub_diag": 0.9993
+    },
+    {
+      "wavelength_px": 24.0,
+      "freq_cyc_per_px": 0.0417,
+      "H_gauss_axial": 0.9519,
+      "H_add_axial": 0.9065,
+      "H_add_diag": 0.9065,
+      "H_sub_axial": 0.9973,
+      "H_sub_diag": 0.9976
+    },
+    {
+      "wavelength_px": 18.0,
+      "freq_cyc_per_px": 0.0556,
+      "H_gauss_axial": 0.9156,
+      "H_add_axial": 0.8383,
+      "H_add_diag": 0.8384,
+      "H_sub_axial": 0.9929,
+      "H_sub_diag": 0.9939
+    },
+    {
+      "wavelength_px": 12.0,
+      "freq_cyc_per_px": 0.0833,
+      "H_gauss_axial": 0.8173,
+      "H_add_axial": 0.664,
+      "H_add_diag": 0.6642,
+      "H_sub_axial": 0.9705,
+      "H_sub_diag": 0.9753
+    },
+    {
+      "wavelength_px": 10.0,
+      "freq_cyc_per_px": 0.1,
+      "H_gauss_axial": 0.7447,
+      "H_add_axial": 0.5456,
+      "H_add_diag": 0.5459,
+      "H_sub_axial": 0.9438,
+      "H_sub_diag": 0.9535
+    },
+    {
+      "wavelength_px": 8.0,
+      "freq_cyc_per_px": 0.125,
+      "H_gauss_axial": 0.6228,
+      "H_add_axial": 0.3674,
+      "H_add_diag": 0.3671,
+      "H_sub_axial": 0.8782,
+      "H_sub_diag": 0.9006
+    },
+    {
+      "wavelength_px": 6.0,
+      "freq_cyc_per_px": 0.1667,
+      "H_gauss_axial": 0.4059,
+      "H_add_axial": 0.1218,
+      "H_add_diag": 0.1158,
+      "H_sub_axial": 0.69,
+      "H_sub_diag": 0.7525
+    },
+    {
+      "wavelength_px": 5.0,
+      "freq_cyc_per_px": 0.2,
+      "H_gauss_axial": 0.2423,
+      "H_add_axial": 0.0079,
+      "H_add_diag": -0.01,
+      "H_sub_axial": 0.4768,
+      "H_sub_diag": 0.5885
+    },
+    {
+      "wavelength_px": 4.0,
+      "freq_cyc_per_px": 0.25,
+      "H_gauss_axial": 0.0519,
+      "H_add_axial": -0.0208,
+      "H_add_diag": -0.0699,
+      "H_sub_axial": 0.1246,
+      "H_sub_diag": 0.321
+    }
+  ]
+}

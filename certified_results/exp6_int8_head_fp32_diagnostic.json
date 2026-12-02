@@ -1,0 +1,39 @@
+{
+  "config": "Streamlined_HDSC_FPN_INT8_Backbone_FP32_OutputHead (325 head output weights kept FP32)",
+  "serialized_jit_kb": 388.34,
+  "cpu_4t_b1_ms": 6.11,
+  "metrics": {
+    "dsbi_997": {
+      "precision": 97.47,
+      "recall": 99.53,
+      "f1": 98.49,
+      "tp": 22521,
+      "fp": 585,
+      "fn": 106
+    },
+    "angelina_43_986": {
+      "precision": 81.16,
+      "recall": 61.95,
+      "f1": 70.27,
+      "tp": 33395,
+      "fp": 7753,
+      "fn": 20510
+    },
+    "angelina_stress_493": {
+      "precision": 79.23,
+      "recall": 42.12,
+      "f1": 55.0,
+      "tp": 11580,
+      "fp": 3035,
+      "fn": 15914
+    },
+    "angelina_uploaded_1041": {
+      "precision": 88.71,
+      "recall": 30.67,
+      "f1": 45.58,
+      "tp": 15136,
+      "fp": 1927,
+      "fn": 34216
+    }
+  }
+}

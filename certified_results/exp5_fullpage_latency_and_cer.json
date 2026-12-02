@@ -1,0 +1,262 @@
+{
+  "exp5a_fullpage_latency": {
+    "RTX5060_GPU": {
+      "Streamlined_HDSC_FPN": {
+        "DSBI_16_Pages": {
+          "pages_timed": 16,
+          "mean_tiles_per_page": 88.0,
+          "decode_tile_ms": 14.35,
+          "prep_ms": 30.02,
+          "fwd_batched_ms": 48.56,
+          "fwd_seq_b1_ms": 233.79,
+          "peak_nms_ms": 152.06,
+          "topo_transcribe_ms": 92.06,
+          "total_batched_ms": 337.05,
+          "total_batched_std_ms": 104.68,
+          "total_seq_b1_ms": 522.28
+        },
+        "Angelina_43_Pages": {
+          "pages_timed": 43,
+          "mean_tiles_per_page": 35.7,
+          "decode_tile_ms": 3.63,
+          "prep_ms": 10.51,
+          "fwd_batched_ms": 19.47,
+          "fwd_seq_b1_ms": 94.97,
+          "peak_nms_ms": 68.91,
+          "topo_transcribe_ms": 42.39,
+          "total_batched_ms": 144.91,
+          "total_batched_std_ms": 37.95,
+          "total_seq_b1_ms": 220.41
+        }
+      },
+      "Proposed_Full": {
+        "DSBI_16_Pages": {
+          "pages_timed": 16,
+          "mean_tiles_per_page": 88.0,
+          "decode_tile_ms": 14.99,
+          "prep_ms": 176.36,
+          "fwd_batched_ms": 53.26,
+          "fwd_seq_b1_ms": 598.3,
+          "peak_nms_ms": 159.88,
+          "topo_transcribe_ms": 95.35,
+          "total_batched_ms": 499.85,
+          "total_batched_std_ms": 105.02,
+          "total_seq_b1_ms": 1044.88
+        },
+        "Angelina_43_Pages": {
+          "pages_timed": 43,
+          "mean_tiles_per_page": 35.7,
+          "decode_tile_ms": 3.78,
+          "prep_ms": 67.44,
+          "fwd_batched_ms": 21.76,
+          "fwd_seq_b1_ms": 188.73,
+          "peak_nms_ms": 29.08,
+          "topo_transcribe_ms": 18.67,
+          "total_batched_ms": 140.74,
+          "total_batched_std_ms": 22.15,
+          "total_seq_b1_ms": 307.7
+        }
+      }
+    },
+    "Core_i9_14900HX_4T_CPU": {
+      "Streamlined_HDSC_FPN": {
+        "DSBI_16_Pages": {
+          "pages_timed": 16,
+          "mean_tiles_per_page": 88.0,
+          "decode_tile_ms": 14.91,
+          "prep_ms": 29.4,
+          "fwd_batched_ms": 425.72,
+          "fwd_seq_b1_ms": 873.67,
+          "peak_nms_ms": 157.73,
+          "topo_transcribe_ms": 93.24,
+          "total_batched_ms": 721.01,
+          "total_batched_std_ms": 113.98,
+          "total_seq_b1_ms": 1168.95
+        },
+        "Angelina_43_Pages": {
+          "pages_timed": 15,
+          "mean_tiles_per_page": 37.0,
+          "decode_tile_ms": 3.91,
+          "prep_ms": 11.46,
+          "fwd_batched_ms": 172.88,
+          "fwd_seq_b1_ms": 350.72,
+          "peak_nms_ms": 62.71,
+          "topo_transcribe_ms": 40.26,
+          "total_batched_ms": 291.23,
+          "total_batched_std_ms": 38.09,
+          "total_seq_b1_ms": 469.06
+        }
+      },
+      "Proposed_Full": {
+        "DSBI_16_Pages": {
+          "pages_timed": 16,
+          "mean_tiles_per_page": 88.0,
+          "decode_tile_ms": 15.01,
+          "prep_ms": 187.0,
+          "fwd_batched_ms": 470.26,
+          "fwd_seq_b1_ms": 1128.86,
+          "peak_nms_ms": 161.39,
+          "topo_transcribe_ms": 100.34,
+          "total_batched_ms": 934.0,
+          "total_batched_std_ms": 108.76,
+          "total_seq_b1_ms": 1592.6
+        },
+        "Angelina_43_Pages": {
+          "pages_timed": 15,
+          "mean_tiles_per_page": 37.0,
+          "decode_tile_ms": 4.27,
+          "prep_ms": 75.26,
+          "fwd_batched_ms": 222.45,
+          "fwd_seq_b1_ms": 418.71,
+          "peak_nms_ms": 33.9,
+          "topo_transcribe_ms": 23.69,
+          "total_batched_ms": 359.57,
+          "total_batched_std_ms": 50.17,
+          "total_seq_b1_ms": 555.83
+        }
+      }
+    }
+  },
+  "exp5b_character_wer": {
+    "Streamlined_HDSC_FPN": {
+      "DSBI_16_Sheets": {
+        "c1_correct_cells": 6807,
+        "c1_total_cells": 6835,
+        "c1_cell_exact_match_pct": 99.59,
+        "c1_cell_error_rate_pct": 0.41,
+        "c1_words_err": 26,
+        "c1_words_total": 1720,
+        "c1_wer_pct": 1.51,
+        "c2_calibrated_levenshtein_cer_pct": 64.78,
+        "c2_blind_levenshtein_cer_pct": 247.18
+      },
+      "Angelina_43_Books": {
+        "c1_correct_cells": 4785,
+        "c1_total_cells": 13286,
+        "c1_cell_exact_match_pct": 36.02,
+        "c1_cell_error_rate_pct": 63.98,
+        "c1_words_err": 2240,
+        "c1_words_total": 2451,
+        "c1_wer_pct": 91.39,
+        "c2_calibrated_levenshtein_cer_pct": 97.7,
+        "c2_blind_levenshtein_cer_pct": 119.12
+      },
+      "Angelina_50_Uploaded": {
+        "c1_correct_cells": 1612,
+        "c1_total_cells": 13013,
+        "c1_cell_exact_match_pct": 12.39,
+        "c1_cell_error_rate_pct": 87.61,
+        "c1_words_err": 9429,
+        "c1_words_total": 10716,
+        "c1_wer_pct": 87.99,
+        "c2_calibrated_levenshtein_cer_pct": 83.89,
+        "c2_blind_levenshtein_cer_pct": 85.0
+      }
+    },
+    "Proposed_Full": {
+      "DSBI_16_Sheets": {
+        "c1_correct_cells": 6809,
+        "c1_total_cells": 6835,
+        "c1_cell_exact_match_pct": 99.62,
+        "c1_cell_error_rate_pct": 0.38,
+        "c1_words_err": 25,
+        "c1_words_total": 1720,
+        "c1_wer_pct": 1.45,
+        "c2_calibrated_levenshtein_cer_pct": 60.32,
+        "c2_blind_levenshtein_cer_pct": 92.87
+      },
+      "Angelina_43_Books": {
+        "c1_correct_cells": 2660,
+        "c1_total_cells": 13286,
+        "c1_cell_exact_match_pct": 20.02,
+        "c1_cell_error_rate_pct": 79.98,
+        "c1_words_err": 2370,
+        "c1_words_total": 2451,
+        "c1_wer_pct": 96.7,
+        "c2_calibrated_levenshtein_cer_pct": 93.64,
+        "c2_blind_levenshtein_cer_pct": 115.37
+      },
+      "Angelina_50_Uploaded": {
+        "c1_correct_cells": 1166,
+        "c1_total_cells": 13013,
+        "c1_cell_exact_match_pct": 8.96,
+        "c1_cell_error_rate_pct": 91.04,
+        "c1_words_err": 9741,
+        "c1_words_total": 10716,
+        "c1_wer_pct": 90.9,
+        "c2_calibrated_levenshtein_cer_pct": 81.86,
+        "c2_blind_levenshtein_cer_pct": 81.33
+      }
+    },
+    "StandardMobileNetV3": {
+      "DSBI_16_Sheets": {
+        "c1_correct_cells": 6794,
+        "c1_total_cells": 6835,
+        "c1_cell_exact_match_pct": 99.4,
+        "c1_cell_error_rate_pct": 0.6,
+        "c1_words_err": 37,
+        "c1_words_total": 1720,
+        "c1_wer_pct": 2.15,
+        "c2_calibrated_levenshtein_cer_pct": 65.15,
+        "c2_blind_levenshtein_cer_pct": 65.15
+      },
+      "Angelina_43_Books": {
+        "c1_correct_cells": 1764,
+        "c1_total_cells": 13286,
+        "c1_cell_exact_match_pct": 13.28,
+        "c1_cell_error_rate_pct": 86.72,
+        "c1_words_err": 2400,
+        "c1_words_total": 2451,
+        "c1_wer_pct": 97.92,
+        "c2_calibrated_levenshtein_cer_pct": 96.43,
+        "c2_blind_levenshtein_cer_pct": 154.61
+      },
+      "Angelina_50_Uploaded": {
+        "c1_correct_cells": 734,
+        "c1_total_cells": 13013,
+        "c1_cell_exact_match_pct": 5.64,
+        "c1_cell_error_rate_pct": 94.36,
+        "c1_words_err": 10127,
+        "c1_words_total": 10716,
+        "c1_wer_pct": 94.5,
+        "c2_calibrated_levenshtein_cer_pct": 83.37,
+        "c2_blind_levenshtein_cer_pct": 85.49
+      }
+    },
+    "w_o_HDSC": {
+      "DSBI_16_Sheets": {
+        "c1_correct_cells": 6812,
+        "c1_total_cells": 6835,
+        "c1_cell_exact_match_pct": 99.66,
+        "c1_cell_error_rate_pct": 0.34,
+        "c1_words_err": 22,
+        "c1_words_total": 1720,
+        "c1_wer_pct": 1.28,
+        "c2_calibrated_levenshtein_cer_pct": 54.6,
+        "c2_blind_levenshtein_cer_pct": 54.6
+      },
+      "Angelina_43_Books": {
+        "c1_correct_cells": 4553,
+        "c1_total_cells": 13286,
+        "c1_cell_exact_match_pct": 34.27,
+        "c1_cell_error_rate_pct": 65.73,
+        "c1_words_err": 2298,
+        "c1_words_total": 2451,
+        "c1_wer_pct": 93.76,
+        "c2_calibrated_levenshtein_cer_pct": 96.52,
+        "c2_blind_levenshtein_cer_pct": 99.02
+      },
+      "Angelina_50_Uploaded": {
+        "c1_correct_cells": 2197,
+        "c1_total_cells": 13013,
+        "c1_cell_exact_match_pct": 16.88,
+        "c1_cell_error_rate_pct": 83.12,
+        "c1_words_err": 8916,
+        "c1_words_total": 10716,
+        "c1_wer_pct": 83.2,
+        "c2_calibrated_levenshtein_cer_pct": 83.84,
+        "c2_blind_levenshtein_cer_pct": 85.29
+      }
+    }
+  }
+}

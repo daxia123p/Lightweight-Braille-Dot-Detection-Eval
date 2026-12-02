@@ -1,0 +1,707 @@
+{
+  "dataset_summary": {
+    "uploaded_photos": 50,
+    "uploaded_cells": 13013,
+    "uploaded_unique_dots": 38544,
+    "uploaded_patches": 1041,
+    "uploaded_patch_dots": 49352,
+    "books_photos": 43,
+    "books_unique_dots": 39345,
+    "dsbi_test_sheets": 16,
+    "dsbi_unique_dots": 18842
+  },
+  "models": {
+    "Streamlined_HDSC_FPN": {
+      "params_exact": 184143,
+      "use_prep": false,
+      "uploaded_patch_level": {
+        "precision": 89.81,
+        "recall": 29.21,
+        "f1": 44.08,
+        "tp": 14416,
+        "fp": 1636,
+        "fn": 34936,
+        "macro_mean_f1": 39.82,
+        "macro_std_f1_ddof0": 31.66,
+        "macro_median_f1": 37.57,
+        "macro_iqr_f1": [
+          7.65,
+          64.8
+        ],
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            85.28,
+            94.21
+          ],
+          "recall": [
+            21.55,
+            37.1
+          ],
+          "f1": [
+            34.97,
+            52.47
+          ]
+        }
+      },
+      "uploaded_full_page_stitched": {
+        "precision": 83.91,
+        "recall": 31.96,
+        "f1": 46.28,
+        "tp": 12317,
+        "fp": 2362,
+        "fn": 26227,
+        "macro_mean_f1": 42.17,
+        "macro_std_f1_ddof0": 31.99,
+        "macro_median_f1": 42.22,
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            77.73,
+            89.55
+          ],
+          "recall": [
+            23.99,
+            40.23
+          ],
+          "f1": [
+            37.26,
+            54.72
+          ]
+        }
+      },
+      "books_43_full_page_stitched": {
+        "precision": 78.66,
+        "recall": 66.86,
+        "f1": 72.28,
+        "tp": 26307,
+        "fp": 7137,
+        "fn": 13038
+      },
+      "dsbi_16_full_page_stitched": {
+        "precision": 99.36,
+        "recall": 99.89,
+        "f1": 99.62,
+        "tp": 18821,
+        "fp": 121,
+        "fn": 21
+      }
+    },
+    "Proposed_Full": {
+      "params_exact": 191951,
+      "use_prep": true,
+      "uploaded_patch_level": {
+        "precision": 92.78,
+        "recall": 20.33,
+        "f1": 33.36,
+        "tp": 10035,
+        "fp": 781,
+        "fn": 39317,
+        "macro_mean_f1": 30.78,
+        "macro_std_f1_ddof0": 27.35,
+        "macro_median_f1": 19.95,
+        "macro_iqr_f1": [
+          5.25,
+          52.23
+        ],
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            90.57,
+            94.53
+          ],
+          "recall": [
+            14.18,
+            26.35
+          ],
+          "f1": [
+            24.58,
+            41.14
+          ]
+        }
+      },
+      "uploaded_full_page_stitched": {
+        "precision": 87.41,
+        "recall": 24.54,
+        "f1": 38.33,
+        "tp": 9460,
+        "fp": 1362,
+        "fn": 29084,
+        "macro_mean_f1": 34.6,
+        "macro_std_f1_ddof0": 27.91,
+        "macro_median_f1": 23.91,
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            83.67,
+            90.48
+          ],
+          "recall": [
+            17.74,
+            31.11
+          ],
+          "f1": [
+            29.35,
+            46.01
+          ]
+        }
+      },
+      "books_43_full_page_stitched": {
+        "precision": 87.61,
+        "recall": 41.59,
+        "f1": 56.4,
+        "tp": 16363,
+        "fp": 2314,
+        "fn": 22982
+      },
+      "dsbi_16_full_page_stitched": {
+        "precision": 98.94,
+        "recall": 99.93,
+        "f1": 99.43,
+        "tp": 18829,
+        "fp": 202,
+        "fn": 13
+      }
+    },
+    "w_o_CAM": {
+      "params_exact": 184143,
+      "use_prep": true,
+      "uploaded_patch_level": {
+        "precision": 93.21,
+        "recall": 27.13,
+        "f1": 42.03,
+        "tp": 13390,
+        "fp": 975,
+        "fn": 35962,
+        "macro_mean_f1": 38.15,
+        "macro_std_f1_ddof0": 29.68,
+        "macro_median_f1": 36.34,
+        "macro_iqr_f1": [
+          6.9,
+          63.8
+        ],
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            91.37,
+            94.72
+          ],
+          "recall": [
+            19.79,
+            34.8
+          ],
+          "f1": [
+            32.64,
+            50.79
+          ]
+        }
+      },
+      "uploaded_full_page_stitched": {
+        "precision": 92.4,
+        "recall": 30.52,
+        "f1": 45.88,
+        "tp": 11762,
+        "fp": 968,
+        "fn": 26782,
+        "macro_mean_f1": 41.46,
+        "macro_std_f1_ddof0": 29.83,
+        "macro_median_f1": 38.78,
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            89.54,
+            94.65
+          ],
+          "recall": [
+            23.06,
+            38.2
+          ],
+          "f1": [
+            36.87,
+            54.17
+          ]
+        }
+      },
+      "books_43_full_page_stitched": {
+        "precision": 90.77,
+        "recall": 52.02,
+        "f1": 66.13,
+        "tp": 20466,
+        "fp": 2081,
+        "fn": 18879
+      },
+      "dsbi_16_full_page_stitched": {
+        "precision": 99.27,
+        "recall": 99.88,
+        "f1": 99.57,
+        "tp": 18819,
+        "fp": 139,
+        "fn": 23
+      }
+    },
+    "w_o_Prep": {
+      "params_exact": 191951,
+      "use_prep": false,
+      "uploaded_patch_level": {
+        "precision": 88.33,
+        "recall": 19.3,
+        "f1": 31.68,
+        "tp": 9525,
+        "fp": 1258,
+        "fn": 39827,
+        "macro_mean_f1": 27.02,
+        "macro_std_f1_ddof0": 29.59,
+        "macro_median_f1": 12.98,
+        "macro_iqr_f1": [
+          0.85,
+          42.38
+        ],
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            84.1,
+            93.24
+          ],
+          "recall": [
+            12.13,
+            27.26
+          ],
+          "f1": [
+            21.38,
+            41.61
+          ]
+        }
+      },
+      "uploaded_full_page_stitched": {
+        "precision": 78.93,
+        "recall": 21.2,
+        "f1": 33.42,
+        "tp": 8172,
+        "fp": 2182,
+        "fn": 30372,
+        "macro_mean_f1": 28.67,
+        "macro_std_f1_ddof0": 29.83,
+        "macro_median_f1": 14.96,
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            70.59,
+            85.54
+          ],
+          "recall": [
+            13.61,
+            29.41
+          ],
+          "f1": [
+            22.86,
+            43.34
+          ]
+        }
+      },
+      "books_43_full_page_stitched": {
+        "precision": 86.96,
+        "recall": 57.16,
+        "f1": 68.98,
+        "tp": 22488,
+        "fp": 3373,
+        "fn": 16857
+      },
+      "dsbi_16_full_page_stitched": {
+        "precision": 99.39,
+        "recall": 99.82,
+        "f1": 99.61,
+        "tp": 18809,
+        "fp": 116,
+        "fn": 33
+      }
+    },
+    "w_o_HDSC": {
+      "params_exact": 208719,
+      "use_prep": true,
+      "uploaded_patch_level": {
+        "precision": 91.64,
+        "recall": 41.5,
+        "f1": 57.13,
+        "tp": 20482,
+        "fp": 1869,
+        "fn": 28870,
+        "macro_mean_f1": 55.79,
+        "macro_std_f1_ddof0": 25.25,
+        "macro_median_f1": 60.84,
+        "macro_iqr_f1": [
+          34.75,
+          77.22
+        ],
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            88.36,
+            94.13
+          ],
+          "recall": [
+            34.07,
+            48.56
+          ],
+          "f1": [
+            49.82,
+            63.92
+          ]
+        }
+      },
+      "uploaded_full_page_stitched": {
+        "precision": 90.67,
+        "recall": 46.36,
+        "f1": 61.35,
+        "tp": 17868,
+        "fp": 1839,
+        "fn": 20676,
+        "macro_mean_f1": 59.67,
+        "macro_std_f1_ddof0": 24.61,
+        "macro_median_f1": 65.68,
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            87.11,
+            93.98
+          ],
+          "recall": [
+            38.81,
+            53.55
+          ],
+          "f1": [
+            54.38,
+            67.77
+          ]
+        }
+      },
+      "books_43_full_page_stitched": {
+        "precision": 79.9,
+        "recall": 60.61,
+        "f1": 68.93,
+        "tp": 23848,
+        "fp": 5998,
+        "fn": 15497
+      },
+      "dsbi_16_full_page_stitched": {
+        "precision": 99.05,
+        "recall": 99.94,
+        "f1": 99.5,
+        "tp": 18831,
+        "fp": 180,
+        "fn": 11
+      }
+    },
+    "w_o_FPN": {
+      "params_exact": 148687,
+      "use_prep": true,
+      "uploaded_patch_level": {
+        "precision": 92.05,
+        "recall": 15.04,
+        "f1": 25.85,
+        "tp": 7422,
+        "fp": 641,
+        "fn": 41930,
+        "macro_mean_f1": 25.52,
+        "macro_std_f1_ddof0": 21.92,
+        "macro_median_f1": 21.09,
+        "macro_iqr_f1": [
+          5.07,
+          41.98
+        ],
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            89.42,
+            94.25
+          ],
+          "recall": [
+            10.79,
+            19.37
+          ],
+          "f1": [
+            19.28,
+            32.03
+          ]
+        }
+      },
+      "uploaded_full_page_stitched": {
+        "precision": 87.85,
+        "recall": 19.08,
+        "f1": 31.35,
+        "tp": 7353,
+        "fp": 1017,
+        "fn": 31191,
+        "macro_mean_f1": 30.06,
+        "macro_std_f1_ddof0": 23.33,
+        "macro_median_f1": 28.85,
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            83.19,
+            91.54
+          ],
+          "recall": [
+            14.1,
+            23.9
+          ],
+          "f1": [
+            24.32,
+            37.79
+          ]
+        }
+      },
+      "books_43_full_page_stitched": {
+        "precision": 88.39,
+        "recall": 31.34,
+        "f1": 46.27,
+        "tp": 12330,
+        "fp": 1620,
+        "fn": 27015
+      },
+      "dsbi_16_full_page_stitched": {
+        "precision": 99.48,
+        "recall": 99.93,
+        "f1": 99.71,
+        "tp": 18829,
+        "fp": 98,
+        "fn": 13
+      }
+    },
+    "StandardMobileNetV3": {
+      "params_exact": 121551,
+      "use_prep": true,
+      "uploaded_patch_level": {
+        "precision": 86.55,
+        "recall": 17.48,
+        "f1": 29.09,
+        "tp": 8629,
+        "fp": 1341,
+        "fn": 40723,
+        "macro_mean_f1": 27.78,
+        "macro_std_f1_ddof0": 22.97,
+        "macro_median_f1": 19.84,
+        "macro_iqr_f1": [
+          6.78,
+          45.02
+        ],
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            82.12,
+            90.03
+          ],
+          "recall": [
+            12.68,
+            22.08
+          ],
+          "f1": [
+            22.03,
+            35.43
+          ]
+        }
+      },
+      "uploaded_full_page_stitched": {
+        "precision": 77.33,
+        "recall": 20.97,
+        "f1": 32.99,
+        "tp": 8083,
+        "fp": 2369,
+        "fn": 30461,
+        "macro_mean_f1": 30.95,
+        "macro_std_f1_ddof0": 23.74,
+        "macro_median_f1": 23.88,
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            71.28,
+            82.81
+          ],
+          "recall": [
+            15.57,
+            26.06
+          ],
+          "f1": [
+            25.66,
+            39.37
+          ]
+        }
+      },
+      "books_43_full_page_stitched": {
+        "precision": 87.9,
+        "recall": 38.14,
+        "f1": 53.2,
+        "tp": 15005,
+        "fp": 2065,
+        "fn": 24340
+      },
+      "dsbi_16_full_page_stitched": {
+        "precision": 99.38,
+        "recall": 99.93,
+        "f1": 99.66,
+        "tp": 18829,
+        "fp": 117,
+        "fn": 13
+      }
+    },
+    "ShuffleNetV2": {
+      "params_exact": 85599,
+      "use_prep": true,
+      "uploaded_patch_level": {
+        "precision": 93.91,
+        "recall": 19.38,
+        "f1": 32.12,
+        "tp": 9562,
+        "fp": 620,
+        "fn": 39790,
+        "macro_mean_f1": 31.55,
+        "macro_std_f1_ddof0": 22.32,
+        "macro_median_f1": 28.42,
+        "macro_iqr_f1": [
+          10.37,
+          48.86
+        ],
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            92.42,
+            95.09
+          ],
+          "recall": [
+            14.84,
+            24.17
+          ],
+          "f1": [
+            25.64,
+            38.52
+          ]
+        }
+      },
+      "uploaded_full_page_stitched": {
+        "precision": 92.85,
+        "recall": 22.19,
+        "f1": 35.81,
+        "tp": 8551,
+        "fp": 658,
+        "fn": 29993,
+        "macro_mean_f1": 34.52,
+        "macro_std_f1_ddof0": 22.63,
+        "macro_median_f1": 32.87,
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            90.15,
+            95.09
+          ],
+          "recall": [
+            17.42,
+            27.2
+          ],
+          "f1": [
+            29.32,
+            42.15
+          ]
+        }
+      },
+      "books_43_full_page_stitched": {
+        "precision": 92.78,
+        "recall": 28.88,
+        "f1": 44.05,
+        "tp": 11364,
+        "fp": 884,
+        "fn": 27981
+      },
+      "dsbi_16_full_page_stitched": {
+        "precision": 99.43,
+        "recall": 99.87,
+        "f1": 99.65,
+        "tp": 18817,
+        "fp": 108,
+        "fn": 25
+      }
+    },
+    "ResNet18": {
+      "params_exact": 766159,
+      "use_prep": true,
+      "uploaded_patch_level": {
+        "precision": 96.41,
+        "recall": 14.22,
+        "f1": 24.79,
+        "tp": 7019,
+        "fp": 261,
+        "fn": 42333,
+        "macro_mean_f1": 22.99,
+        "macro_std_f1_ddof0": 23.74,
+        "macro_median_f1": 13.91,
+        "macro_iqr_f1": [
+          2.71,
+          37.06
+        ],
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            95.55,
+            97.14
+          ],
+          "recall": [
+            9.79,
+            18.56
+          ],
+          "f1": [
+            17.78,
+            31.15
+          ]
+        }
+      },
+      "uploaded_full_page_stitched": {
+        "precision": 96.1,
+        "recall": 16.44,
+        "f1": 28.08,
+        "tp": 6337,
+        "fp": 257,
+        "fn": 32207,
+        "macro_mean_f1": 25.52,
+        "macro_std_f1_ddof0": 24.74,
+        "macro_median_f1": 18.48,
+        "cluster_bootstrap_95ci": {
+          "precision": [
+            94.38,
+            97.57
+          ],
+          "recall": [
+            11.55,
+            21.06
+          ],
+          "f1": [
+            20.57,
+            34.58
+          ]
+        }
+      },
+      "books_43_full_page_stitched": {
+        "precision": 98.15,
+        "recall": 29.85,
+        "f1": 45.78,
+        "tp": 11746,
+        "fp": 221,
+        "fn": 27599
+      },
+      "dsbi_16_full_page_stitched": {
+        "precision": 99.86,
+        "recall": 99.94,
+        "f1": 99.9,
+        "tp": 18831,
+        "fp": 26,
+        "fn": 11
+      }
+    }
+  },
+  "paired_comparisons": {
+    "Streamlined_vs_Full_UPatch": {
+      "delta_f1_mean": 10.64,
+      "ci_95": [
+        2.56,
+        18.7
+      ],
+      "two_sided_p": 0.014
+    },
+    "Streamlined_vs_Full_UPage": {
+      "delta_f1_mean": 7.88,
+      "ci_95": [
+        -0.54,
+        16.2
+      ],
+      "two_sided_p": 0.069
+    },
+    "Streamlined_vs_w_o_HDSC_UPatch": {
+      "delta_f1_mean": -13.24,
+      "ci_95": [
+        -21.45,
+        -5.36
+      ],
+      "two_sided_p": 0.0
+    }
+  }
+}

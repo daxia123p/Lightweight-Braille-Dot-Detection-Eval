@@ -1,0 +1,23 @@
+{
+  "DSBI_16_Sheets": {
+    "nonblank_calibrated_cer_pct": 38.82,
+    "nonblank_blind_cer_pct": 101.69,
+    "proportional_gap_calibrated_cer_pct": 36.23,
+    "proportional_gap_blind_cer_pct": 218.07,
+    "ref_nonblank_chars": 6814
+  },
+  "Angelina_43_Books": {
+    "nonblank_calibrated_cer_pct": 97.3,
+    "nonblank_blind_cer_pct": 104.02,
+    "proportional_gap_calibrated_cer_pct": 97.47,
+    "proportional_gap_blind_cer_pct": 118.44,
+    "ref_nonblank_chars": 13286
+  },
+  "Angelina_50_Uploaded": {
+    "nonblank_calibrated_cer_pct": 95.42,
+    "nonblank_blind_cer_pct": 96.37,
+    "proportional_gap_calibrated_cer_pct": 89.57,
+    "proportional_gap_blind_cer_pct": 96.36,
+    "ref_nonblank_chars": 13013
+  }
+}

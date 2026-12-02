@@ -1,0 +1,47 @@
+{
+  "policy": "EXP-7 Branch B: Retract 1.0 MiB MCU claim; specify >=2 MiB internal SRAM / external PSRAM MCU or embedded Linux SBC",
+  "configs": {
+    "submitted_isolated_lower_bound": {
+      "description": "Original isolated scheduling estimate (FP32 patch prep + tensor arena, no camera DMA or runtime)",
+      "items_kib": {
+        "input_patch_buffer_256x256x3_uint8": 192.0,
+        "fp32_preprocessing_scratch_256x256x3": 768.0,
+        "int8_stem_ping_pong_subset": 59.5,
+        "camera_dma_double_buffer": 0.0,
+        "full_page_frame_buffer": 0.0,
+        "cmsis_nn_im2col_alignment_scratch": 0.0,
+        "tflite_micro_runtime_stack_metadata": 0.0
+      },
+      "total_sram_kib": 1019.5,
+      "total_sram_mib": 0.996,
+      "fits_1024kib_mcu": true
+    },
+    "int8_patch_streaming_mcu_realistic": {
+      "description": "Realistic patch-streaming MCU firmware (Streamlined INT8 HDSC-FPN without FP32 prep, with DCMI QVGA/patch DMA + CMSIS-NN + RTOS)",
+      "items_kib": {
+        "int8_weights_xip_flash_note": 0.0,
+        "camera_dcmi_dma_double_buffer_2x256x256x3_u8": 384.0,
+        "int8_neural_tensor_arena_stem_fpn_pingpong": 640.0,
+        "cmsis_nn_im2col_32byte_alignment_padding": 48.0,
+        "tflite_micro_interpreter_quant_params_rtos_stack": 96.0
+      },
+      "total_sram_kib": 1168.0,
+      "total_sram_mib": 1.141,
+      "fits_1024kib_mcu": false
+    },
+    "full_page_autonomous_mcu_no_psram": {
+      "description": "Autonomous full-page photo capture + tiling + transcription in internal SRAM (1024x1376 grayscale/RGB)",
+      "items_kib": {
+        "full_page_capture_frame_buffer_1024x1376x1_luma": 1376.0,
+        "camera_dcmi_dma_double_buffer_2x256x256x3_u8": 384.0,
+        "int8_neural_tensor_arena_stem_fpn_pingpong": 640.0,
+        "cmsis_nn_im2col_32byte_alignment_padding": 48.0,
+        "tflite_micro_interpreter_quant_params_rtos_stack": 96.0,
+        "cross_patch_nms_and_topological_grid_heap": 64.0
+      },
+      "total_sram_kib": 2608.0,
+      "total_sram_mib": 2.547,
+      "fits_1024kib_mcu": false
+    }
+  }
+}

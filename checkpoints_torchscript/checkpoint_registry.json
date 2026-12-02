@@ -1,0 +1,52 @@
+{
+  "Streamlined_HDSC_FPN_0.184M_fp32.pt": {
+    "input_prep": "linear_neg1_pos1",
+    "anchor_idx": 1,
+    "conf_thresh": 0.45,
+    "kb": 892.62
+  },
+  "Streamlined_HDSC_FPN_0.184M_int8.pt": {
+    "input_prep": "linear_neg1_pos1",
+    "anchor_idx": 1,
+    "conf_thresh": 0.45,
+    "quantized_engine": "x86",
+    "kb": 391.38
+  },
+  "Streamlined_HDSC_FPN_0.184M_int8_fp32head.pt": {
+    "input_prep": "linear_neg1_pos1",
+    "anchor_idx": 1,
+    "conf_thresh": 0.45,
+    "quantized_engine": "x86",
+    "kb": 390.28
+  },
+  "Scanner_Calibrated_Full_0.192M_fp32.pt": {
+    "input_prep": "adaptive_4stage",
+    "anchor_idx": 1,
+    "conf_thresh": 0.45,
+    "kb": 1335.88
+  },
+  "Dense_Streamlined_Linear_0.209M_fp32.pt": {
+    "input_prep": "linear_neg1_pos1",
+    "anchor_idx": 1,
+    "conf_thresh": 0.45,
+    "kb": 1004.38
+  },
+  "BraU_Net_OBR_fp32.pt": {
+    "input_prep": "linear_neg1_pos1",
+    "anchor_idx": 0,
+    "conf_thresh": 0.45,
+    "kb": 6918.94
+  },
+  "RetinaNet_FPN_OBR_fp32.pt": {
+    "input_prep": "linear_neg1_pos1",
+    "anchor_idx": 0,
+    "conf_thresh": 0.3,
+    "kb": 16470.33
+  },
+  "YOLOv8n_BR_OBR_fp32.pt": {
+    "input_prep": "linear_neg1_pos1",
+    "anchor_idx": 0,
+    "conf_thresh": 0.45,
+    "kb": 7386.52
+  }
+}

@@ -1,0 +1,4234 @@
+{
+  "P0_Linear": {
+    "time_s": 589.7,
+    "aggregate_3seeds": {
+      "dsbi_test": {
+        "f1_mean": 96.78,
+        "f1_std": 2.21,
+        "p_mean": 94.47,
+        "r_mean": 99.3,
+        "per_seed_f1": [
+          98.28,
+          98.41,
+          93.65
+        ]
+      },
+      "angelina_books_43": {
+        "f1_mean": 60.49,
+        "f1_std": 4.97,
+        "p_mean": 86.7,
+        "r_mean": 46.75,
+        "per_seed_f1": [
+          67.26,
+          55.46,
+          58.76
+        ],
+        "small_lt6_f1_mean": 53.86,
+        "small_lt6_f1_std": 7.56,
+        "medium_6_8_f1_mean": 61.91,
+        "medium_6_8_f1_std": 4.51
+      },
+      "angelina_uploaded_50": {
+        "f1_mean": 30.78,
+        "f1_std": 8.3,
+        "p_mean": 88.94,
+        "r_mean": 18.88,
+        "per_seed_f1": [
+          42.5,
+          25.45,
+          24.38
+        ]
+      },
+      "angelina_stress_493": {
+        "f1_mean": 46.9,
+        "f1_std": 5.96,
+        "p_mean": 85.72,
+        "r_mean": 32.53,
+        "per_seed_f1": [
+          54.86,
+          45.33,
+          40.52
+        ]
+      }
+    },
+    "seed_runs": {
+      "42": {
+        "best_val_epoch": 25,
+        "best_val_f1": 98.08,
+        "dsbi_test": {
+          "precision": 97.03,
+          "recall": 99.56,
+          "f1": 98.28,
+          "tp": 22528,
+          "fp": 689,
+          "fn": 99,
+          "strata": {
+            "normal": {
+              "precision": 97.03,
+              "recall": 99.56,
+              "f1": 98.28,
+              "tp": 22528,
+              "fp": 689,
+              "fn": 99
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 87.1,
+          "recall": 54.78,
+          "f1": 67.26,
+          "tp": 29529,
+          "fp": 4375,
+          "fn": 24376,
+          "bootstrap_95ci": {
+            "precision": [
+              85.06,
+              88.72
+            ],
+            "recall": [
+              51.45,
+              58.11
+            ],
+            "f1": [
+              64.79,
+              69.5
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 86.57,
+              "recall": 55.82,
+              "f1": 67.87,
+              "tp": 24268,
+              "fp": 3766,
+              "fn": 19207
+            },
+            "small_lt6": {
+              "precision": 89.63,
+              "recall": 50.44,
+              "f1": 64.55,
+              "tp": 5261,
+              "fp": 609,
+              "fn": 5169
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 92.72,
+          "recall": 27.57,
+          "f1": 42.5,
+          "tp": 13605,
+          "fp": 1069,
+          "fn": 35747,
+          "bootstrap_95ci": {
+            "precision": [
+              89.79,
+              95.37
+            ],
+            "recall": [
+              20.0,
+              34.78
+            ],
+            "f1": [
+              32.8,
+              50.74
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 93.44,
+              "recall": 31.11,
+              "f1": 46.68,
+              "tp": 11157,
+              "fp": 783,
+              "fn": 24703
+            },
+            "small_lt6": {
+              "precision": 88.94,
+              "recall": 16.98,
+              "f1": 28.52,
+              "tp": 2259,
+              "fp": 281,
+              "fn": 11043
+            },
+            "large_gt8": {
+              "precision": 97.42,
+              "recall": 99.47,
+              "f1": 98.44,
+              "tp": 189,
+              "fp": 5,
+              "fn": 1
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 86.61,
+          "recall": 40.14,
+          "f1": 54.86,
+          "tp": 11037,
+          "fp": 1707,
+          "fn": 16457,
+          "bootstrap_95ci": {
+            "precision": [
+              83.42,
+              89.33
+            ],
+            "recall": [
+              35.75,
+              44.5
+            ],
+            "f1": [
+              50.47,
+              58.85
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 86.51,
+              "recall": 55.56,
+              "f1": 67.66,
+              "tp": 7839,
+              "fp": 1222,
+              "fn": 6271
+            },
+            "strong": {
+              "precision": 73.95,
+              "recall": 10.35,
+              "f1": 18.16,
+              "tp": 704,
+              "fp": 248,
+              "fn": 6099
+            },
+            "weak": {
+              "precision": 91.32,
+              "recall": 37.9,
+              "f1": 53.57,
+              "tp": 2494,
+              "fp": 237,
+              "fn": 4087
+            }
+          }
+        }
+      },
+      "100": {
+        "best_val_epoch": 22,
+        "best_val_f1": 98.05,
+        "dsbi_test": {
+          "precision": 97.56,
+          "recall": 99.29,
+          "f1": 98.41,
+          "tp": 22466,
+          "fp": 563,
+          "fn": 161,
+          "strata": {
+            "normal": {
+              "precision": 97.56,
+              "recall": 99.29,
+              "f1": 98.41,
+              "tp": 22466,
+              "fp": 563,
+              "fn": 161
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 88.98,
+          "recall": 40.29,
+          "f1": 55.46,
+          "tp": 21718,
+          "fp": 2691,
+          "fn": 32187,
+          "bootstrap_95ci": {
+            "precision": [
+              85.83,
+              91.69
+            ],
+            "recall": [
+              36.1,
+              44.69
+            ],
+            "f1": [
+              51.35,
+              59.25
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 88.0,
+              "recall": 42.1,
+              "f1": 56.95,
+              "tp": 18303,
+              "fp": 2495,
+              "fn": 25172
+            },
+            "small_lt6": {
+              "precision": 94.57,
+              "recall": 32.74,
+              "f1": 48.64,
+              "tp": 3415,
+              "fp": 196,
+              "fn": 7015
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 88.14,
+          "recall": 14.87,
+          "f1": 25.45,
+          "tp": 7340,
+          "fp": 988,
+          "fn": 42012,
+          "bootstrap_95ci": {
+            "precision": [
+              83.58,
+              92.8
+            ],
+            "recall": [
+              8.06,
+              22.15
+            ],
+            "f1": [
+              14.76,
+              35.46
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 91.49,
+              "recall": 16.72,
+              "f1": 28.28,
+              "tp": 5997,
+              "fp": 558,
+              "fn": 29863
+            },
+            "small_lt6": {
+              "precision": 73.21,
+              "recall": 8.67,
+              "f1": 15.5,
+              "tp": 1153,
+              "fp": 422,
+              "fn": 12149
+            },
+            "large_gt8": {
+              "precision": 95.96,
+              "recall": 100.0,
+              "f1": 97.94,
+              "tp": 190,
+              "fp": 8,
+              "fn": 0
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 85.36,
+          "recall": 30.86,
+          "f1": 45.33,
+          "tp": 8485,
+          "fp": 1455,
+          "fn": 19009,
+          "bootstrap_95ci": {
+            "precision": [
+              80.89,
+              89.36
+            ],
+            "recall": [
+              26.48,
+              35.02
+            ],
+            "f1": [
+              40.36,
+              49.49
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 87.58,
+              "recall": 39.74,
+              "f1": 54.68,
+              "tp": 5608,
+              "fp": 795,
+              "fn": 8502
+            },
+            "strong": {
+              "precision": 74.54,
+              "recall": 8.31,
+              "f1": 14.95,
+              "tp": 565,
+              "fp": 193,
+              "fn": 6238
+            },
+            "weak": {
+              "precision": 83.2,
+              "recall": 35.13,
+              "f1": 49.4,
+              "tp": 2312,
+              "fp": 467,
+              "fn": 4269
+            }
+          }
+        }
+      },
+      "2026": {
+        "best_val_epoch": 17,
+        "best_val_f1": 93.38,
+        "dsbi_test": {
+          "precision": 88.82,
+          "recall": 99.04,
+          "f1": 93.65,
+          "tp": 22409,
+          "fp": 2821,
+          "fn": 218,
+          "strata": {
+            "normal": {
+              "precision": 88.82,
+              "recall": 99.04,
+              "f1": 93.65,
+              "tp": 22409,
+              "fp": 2821,
+              "fn": 218
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 84.03,
+          "recall": 45.17,
+          "f1": 58.76,
+          "tp": 24350,
+          "fp": 4628,
+          "fn": 29555,
+          "bootstrap_95ci": {
+            "precision": [
+              81.74,
+              86.35
+            ],
+            "recall": [
+              40.44,
+              49.77
+            ],
+            "f1": [
+              54.86,
+              62.42
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 83.15,
+              "recall": 48.06,
+              "f1": 60.91,
+              "tp": 20895,
+              "fp": 4235,
+              "fn": 22580
+            },
+            "small_lt6": {
+              "precision": 89.79,
+              "recall": 33.13,
+              "f1": 48.4,
+              "tp": 3455,
+              "fp": 393,
+              "fn": 6975
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 85.95,
+          "recall": 14.21,
+          "f1": 24.38,
+          "tp": 7011,
+          "fp": 1146,
+          "fn": 42341,
+          "bootstrap_95ci": {
+            "precision": [
+              79.75,
+              91.65
+            ],
+            "recall": [
+              8.56,
+              20.47
+            ],
+            "f1": [
+              15.56,
+              33.22
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 88.24,
+              "recall": 16.81,
+              "f1": 28.24,
+              "tp": 6027,
+              "fp": 803,
+              "fn": 29833
+            },
+            "small_lt6": {
+              "precision": 73.11,
+              "recall": 5.97,
+              "f1": 11.04,
+              "tp": 794,
+              "fp": 292,
+              "fn": 12508
+            },
+            "large_gt8": {
+              "precision": 78.84,
+              "recall": 100.0,
+              "f1": 88.17,
+              "tp": 190,
+              "fp": 51,
+              "fn": 0
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 85.19,
+          "recall": 26.58,
+          "f1": 40.52,
+          "tp": 7309,
+          "fp": 1271,
+          "fn": 20185,
+          "bootstrap_95ci": {
+            "precision": [
+              81.82,
+              88.4
+            ],
+            "recall": [
+              22.94,
+              30.04
+            ],
+            "f1": [
+              36.2,
+              44.42
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 84.99,
+              "recall": 41.5,
+              "f1": 55.76,
+              "tp": 5855,
+              "fp": 1034,
+              "fn": 8255
+            },
+            "strong": {
+              "precision": 72.43,
+              "recall": 3.94,
+              "f1": 7.47,
+              "tp": 268,
+              "fp": 102,
+              "fn": 6535
+            },
+            "weak": {
+              "precision": 89.78,
+              "recall": 18.02,
+              "f1": 30.02,
+              "tp": 1186,
+              "fp": 135,
+              "fn": 5395
+            }
+          }
+        }
+      }
+    }
+  },
+  "P1_ZScore": {
+    "time_s": 635.2,
+    "aggregate_3seeds": {
+      "dsbi_test": {
+        "f1_mean": 95.68,
+        "f1_std": 4.24,
+        "p_mean": 92.29,
+        "r_mean": 99.71,
+        "per_seed_f1": [
+          89.69,
+          98.74,
+          98.62
+        ]
+      },
+      "angelina_books_43": {
+        "f1_mean": 52.02,
+        "f1_std": 9.52,
+        "p_mean": 90.69,
+        "r_mean": 37.32,
+        "per_seed_f1": [
+          41.11,
+          50.65,
+          64.3
+        ],
+        "small_lt6_f1_mean": 42.54,
+        "small_lt6_f1_std": 10.94,
+        "medium_6_8_f1_mean": 54.07,
+        "medium_6_8_f1_std": 9.21
+      },
+      "angelina_uploaded_50": {
+        "f1_mean": 36.23,
+        "f1_std": 7.18,
+        "p_mean": 90.55,
+        "r_mean": 22.98,
+        "per_seed_f1": [
+          27.48,
+          36.15,
+          45.07
+        ]
+      },
+      "angelina_stress_493": {
+        "f1_mean": 42.89,
+        "f1_std": 9.71,
+        "p_mean": 91.4,
+        "r_mean": 28.72,
+        "per_seed_f1": [
+          31.58,
+          41.79,
+          55.3
+        ]
+      }
+    },
+    "seed_runs": {
+      "42": {
+        "best_val_epoch": 18,
+        "best_val_f1": 89.05,
+        "dsbi_test": {
+          "precision": 81.45,
+          "recall": 99.79,
+          "f1": 89.69,
+          "tp": 22579,
+          "fp": 5143,
+          "fn": 48,
+          "strata": {
+            "normal": {
+              "precision": 81.45,
+              "recall": 99.79,
+              "f1": 89.69,
+              "tp": 22579,
+              "fp": 5143,
+              "fn": 48
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 93.09,
+          "recall": 26.38,
+          "f1": 41.11,
+          "tp": 14221,
+          "fp": 1056,
+          "fn": 39684,
+          "bootstrap_95ci": {
+            "precision": [
+              91.71,
+              94.5
+            ],
+            "recall": [
+              22.33,
+              30.52
+            ],
+            "f1": [
+              35.98,
+              45.98
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 92.75,
+              "recall": 28.34,
+              "f1": 43.41,
+              "tp": 12320,
+              "fp": 963,
+              "fn": 31155
+            },
+            "small_lt6": {
+              "precision": 95.34,
+              "recall": 18.23,
+              "f1": 30.6,
+              "tp": 1901,
+              "fp": 93,
+              "fn": 8529
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 92.79,
+          "recall": 16.12,
+          "f1": 27.48,
+          "tp": 7958,
+          "fp": 618,
+          "fn": 41394,
+          "bootstrap_95ci": {
+            "precision": [
+              90.99,
+              94.2
+            ],
+            "recall": [
+              10.52,
+              21.84
+            ],
+            "f1": [
+              18.9,
+              35.39
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 92.92,
+              "recall": 17.94,
+              "f1": 30.07,
+              "tp": 6433,
+              "fp": 490,
+              "fn": 29427
+            },
+            "small_lt6": {
+              "precision": 92.51,
+              "recall": 10.12,
+              "f1": 18.24,
+              "tp": 1346,
+              "fp": 109,
+              "fn": 11956
+            },
+            "large_gt8": {
+              "precision": 90.4,
+              "recall": 94.21,
+              "f1": 92.27,
+              "tp": 179,
+              "fp": 19,
+              "fn": 11
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 93.6,
+          "recall": 19.0,
+          "f1": 31.58,
+          "tp": 5223,
+          "fp": 357,
+          "fn": 22271,
+          "bootstrap_95ci": {
+            "precision": [
+              91.39,
+              95.3
+            ],
+            "recall": [
+              15.57,
+              22.43
+            ],
+            "f1": [
+              26.73,
+              36.21
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 93.56,
+              "recall": 24.59,
+              "f1": 38.95,
+              "tp": 3470,
+              "fp": 239,
+              "fn": 10640
+            },
+            "strong": {
+              "precision": 80.8,
+              "recall": 1.48,
+              "f1": 2.92,
+              "tp": 101,
+              "fp": 24,
+              "fn": 6702
+            },
+            "weak": {
+              "precision": 94.62,
+              "recall": 25.1,
+              "f1": 39.68,
+              "tp": 1652,
+              "fp": 94,
+              "fn": 4929
+            }
+          }
+        }
+      },
+      "100": {
+        "best_val_epoch": 18,
+        "best_val_f1": 98.54,
+        "dsbi_test": {
+          "precision": 97.85,
+          "recall": 99.65,
+          "f1": 98.74,
+          "tp": 22548,
+          "fp": 496,
+          "fn": 79,
+          "strata": {
+            "normal": {
+              "precision": 97.85,
+              "recall": 99.65,
+              "f1": 98.74,
+              "tp": 22548,
+              "fp": 496,
+              "fn": 79
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 90.01,
+          "recall": 35.24,
+          "f1": 50.65,
+          "tp": 18994,
+          "fp": 2108,
+          "fn": 34911,
+          "bootstrap_95ci": {
+            "precision": [
+              87.97,
+              92.03
+            ],
+            "recall": [
+              30.75,
+              39.43
+            ],
+            "f1": [
+              45.98,
+              54.75
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 89.37,
+              "recall": 37.6,
+              "f1": 52.93,
+              "tp": 16347,
+              "fp": 1944,
+              "fn": 27128
+            },
+            "small_lt6": {
+              "precision": 94.17,
+              "recall": 25.38,
+              "f1": 39.98,
+              "tp": 2647,
+              "fp": 164,
+              "fn": 7783
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 89.93,
+          "recall": 22.63,
+          "f1": 36.15,
+          "tp": 11166,
+          "fp": 1251,
+          "fn": 38186,
+          "bootstrap_95ci": {
+            "precision": [
+              86.87,
+              92.59
+            ],
+            "recall": [
+              16.19,
+              28.67
+            ],
+            "f1": [
+              27.51,
+              43.58
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 90.28,
+              "recall": 24.09,
+              "f1": 38.03,
+              "tp": 8639,
+              "fp": 930,
+              "fn": 27221
+            },
+            "small_lt6": {
+              "precision": 88.14,
+              "recall": 17.59,
+              "f1": 29.33,
+              "tp": 2340,
+              "fp": 315,
+              "fn": 10962
+            },
+            "large_gt8": {
+              "precision": 96.89,
+              "recall": 98.42,
+              "f1": 97.65,
+              "tp": 187,
+              "fp": 6,
+              "fn": 3
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 91.54,
+          "recall": 27.07,
+          "f1": 41.79,
+          "tp": 7443,
+          "fp": 688,
+          "fn": 20051,
+          "bootstrap_95ci": {
+            "precision": [
+              89.45,
+              93.37
+            ],
+            "recall": [
+              22.53,
+              31.24
+            ],
+            "f1": [
+              36.2,
+              46.74
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 91.94,
+              "recall": 35.15,
+              "f1": 50.85,
+              "tp": 4959,
+              "fp": 435,
+              "fn": 9151
+            },
+            "strong": {
+              "precision": 83.24,
+              "recall": 4.6,
+              "f1": 8.72,
+              "tp": 313,
+              "fp": 63,
+              "fn": 6490
+            },
+            "weak": {
+              "precision": 91.95,
+              "recall": 32.99,
+              "f1": 48.56,
+              "tp": 2171,
+              "fp": 190,
+              "fn": 4410
+            }
+          }
+        }
+      },
+      "2026": {
+        "best_val_epoch": 22,
+        "best_val_f1": 98.54,
+        "dsbi_test": {
+          "precision": 97.58,
+          "recall": 99.7,
+          "f1": 98.62,
+          "tp": 22558,
+          "fp": 560,
+          "fn": 69,
+          "strata": {
+            "normal": {
+              "precision": 97.58,
+              "recall": 99.7,
+              "f1": 98.62,
+              "tp": 22558,
+              "fp": 560,
+              "fn": 69
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 88.97,
+          "recall": 50.34,
+          "f1": 64.3,
+          "tp": 27138,
+          "fp": 3365,
+          "fn": 26767,
+          "bootstrap_95ci": {
+            "precision": [
+              86.51,
+              91.0
+            ],
+            "recall": [
+              46.33,
+              54.26
+            ],
+            "f1": [
+              60.97,
+              67.28
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 88.37,
+              "recall": 52.52,
+              "f1": 65.88,
+              "tp": 22833,
+              "fp": 3006,
+              "fn": 20642
+            },
+            "small_lt6": {
+              "precision": 92.3,
+              "recall": 41.28,
+              "f1": 57.04,
+              "tp": 4305,
+              "fp": 359,
+              "fn": 6125
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 88.94,
+          "recall": 30.19,
+          "f1": 45.07,
+          "tp": 14897,
+          "fp": 1853,
+          "fn": 34455,
+          "bootstrap_95ci": {
+            "precision": [
+              84.38,
+              93.02
+            ],
+            "recall": [
+              22.26,
+              37.86
+            ],
+            "f1": [
+              35.74,
+              53.23
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 89.2,
+              "recall": 32.88,
+              "f1": 48.05,
+              "tp": 11791,
+              "fp": 1428,
+              "fn": 24069
+            },
+            "small_lt6": {
+              "precision": 87.5,
+              "recall": 21.94,
+              "f1": 35.09,
+              "tp": 2919,
+              "fp": 417,
+              "fn": 10383
+            },
+            "large_gt8": {
+              "precision": 95.9,
+              "recall": 98.42,
+              "f1": 97.14,
+              "tp": 187,
+              "fp": 8,
+              "fn": 3
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 89.05,
+          "recall": 40.1,
+          "f1": 55.3,
+          "tp": 11025,
+          "fp": 1356,
+          "fn": 16469,
+          "bootstrap_95ci": {
+            "precision": [
+              86.98,
+              90.8
+            ],
+            "recall": [
+              35.1,
+              44.62
+            ],
+            "f1": [
+              50.22,
+              59.7
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 91.26,
+              "recall": 49.06,
+              "f1": 63.82,
+              "tp": 6923,
+              "fp": 663,
+              "fn": 7187
+            },
+            "strong": {
+              "precision": 69.55,
+              "recall": 12.39,
+              "f1": 21.04,
+              "tp": 843,
+              "fp": 369,
+              "fn": 5960
+            },
+            "weak": {
+              "precision": 90.96,
+              "recall": 49.52,
+              "f1": 64.13,
+              "tp": 3259,
+              "fp": 324,
+              "fn": 3322
+            }
+          }
+        }
+      }
+    }
+  },
+  "P2_Piecewise_ZScore": {
+    "time_s": 635.3,
+    "aggregate_3seeds": {
+      "dsbi_test": {
+        "f1_mean": 98.62,
+        "f1_std": 0.07,
+        "p_mean": 97.59,
+        "r_mean": 99.68,
+        "per_seed_f1": [
+          98.6,
+          98.54,
+          98.72
+        ]
+      },
+      "angelina_books_43": {
+        "f1_mean": 46.37,
+        "f1_std": 11.52,
+        "p_mean": 88.54,
+        "r_mean": 32.43,
+        "per_seed_f1": [
+          30.55,
+          50.9,
+          57.66
+        ],
+        "small_lt6_f1_mean": 41.27,
+        "small_lt6_f1_std": 13.12,
+        "medium_6_8_f1_mean": 47.5,
+        "medium_6_8_f1_std": 11.25
+      },
+      "angelina_uploaded_50": {
+        "f1_mean": 33.68,
+        "f1_std": 8.43,
+        "p_mean": 91.38,
+        "r_mean": 21.02,
+        "per_seed_f1": [
+          23.22,
+          33.95,
+          43.87
+        ]
+      },
+      "angelina_stress_493": {
+        "f1_mean": 39.14,
+        "f1_std": 9.8,
+        "p_mean": 87.47,
+        "r_mean": 25.83,
+        "per_seed_f1": [
+          26.01,
+          41.84,
+          49.56
+        ]
+      }
+    },
+    "seed_runs": {
+      "42": {
+        "best_val_epoch": 24,
+        "best_val_f1": 98.45,
+        "dsbi_test": {
+          "precision": 97.59,
+          "recall": 99.64,
+          "f1": 98.6,
+          "tp": 22545,
+          "fp": 557,
+          "fn": 82,
+          "strata": {
+            "normal": {
+              "precision": 97.59,
+              "recall": 99.64,
+              "f1": 98.6,
+              "tp": 22545,
+              "fp": 557,
+              "fn": 82
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 90.19,
+          "recall": 18.39,
+          "f1": 30.55,
+          "tp": 9913,
+          "fp": 1078,
+          "fn": 43992,
+          "bootstrap_95ci": {
+            "precision": [
+              88.02,
+              92.06
+            ],
+            "recall": [
+              15.88,
+              21.09
+            ],
+            "f1": [
+              27.03,
+              34.21
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 89.5,
+              "recall": 19.37,
+              "f1": 31.85,
+              "tp": 8422,
+              "fp": 988,
+              "fn": 35053
+            },
+            "small_lt6": {
+              "precision": 94.31,
+              "recall": 14.3,
+              "f1": 24.83,
+              "tp": 1491,
+              "fp": 90,
+              "fn": 8939
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 92.87,
+          "recall": 13.27,
+          "f1": 23.22,
+          "tp": 6548,
+          "fp": 503,
+          "fn": 42804,
+          "bootstrap_95ci": {
+            "precision": [
+              90.57,
+              94.51
+            ],
+            "recall": [
+              9.18,
+              17.9
+            ],
+            "f1": [
+              16.68,
+              30.08
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 93.82,
+              "recall": 14.35,
+              "f1": 24.89,
+              "tp": 5146,
+              "fp": 339,
+              "fn": 30714
+            },
+            "small_lt6": {
+              "precision": 88.48,
+              "recall": 9.13,
+              "f1": 16.55,
+              "tp": 1214,
+              "fp": 158,
+              "fn": 12088
+            },
+            "large_gt8": {
+              "precision": 96.91,
+              "recall": 98.95,
+              "f1": 97.92,
+              "tp": 188,
+              "fp": 6,
+              "fn": 2
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 87.34,
+          "recall": 15.28,
+          "f1": 26.01,
+          "tp": 4201,
+          "fp": 609,
+          "fn": 23293,
+          "bootstrap_95ci": {
+            "precision": [
+              83.23,
+              90.62
+            ],
+            "recall": [
+              12.75,
+              17.89
+            ],
+            "f1": [
+              22.15,
+              29.77
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 91.35,
+              "recall": 18.57,
+              "f1": 30.86,
+              "tp": 2620,
+              "fp": 248,
+              "fn": 11490
+            },
+            "strong": {
+              "precision": 60.35,
+              "recall": 5.62,
+              "f1": 10.27,
+              "tp": 382,
+              "fp": 251,
+              "fn": 6421
+            },
+            "weak": {
+              "precision": 91.6,
+              "recall": 18.22,
+              "f1": 30.39,
+              "tp": 1199,
+              "fp": 110,
+              "fn": 5382
+            }
+          }
+        }
+      },
+      "100": {
+        "best_val_epoch": 22,
+        "best_val_f1": 98.34,
+        "dsbi_test": {
+          "precision": 97.41,
+          "recall": 99.7,
+          "f1": 98.54,
+          "tp": 22559,
+          "fp": 599,
+          "fn": 68,
+          "strata": {
+            "normal": {
+              "precision": 97.41,
+              "recall": 99.7,
+              "f1": 98.54,
+              "tp": 22559,
+              "fp": 599,
+              "fn": 68
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 89.13,
+          "recall": 35.62,
+          "f1": 50.9,
+          "tp": 19199,
+          "fp": 2341,
+          "fn": 34706,
+          "bootstrap_95ci": {
+            "precision": [
+              86.99,
+              91.01
+            ],
+            "recall": [
+              31.72,
+              39.55
+            ],
+            "f1": [
+              46.78,
+              54.71
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 88.49,
+              "recall": 37.65,
+              "f1": 52.82,
+              "tp": 16368,
+              "fp": 2128,
+              "fn": 27107
+            },
+            "small_lt6": {
+              "precision": 93.0,
+              "recall": 27.14,
+              "f1": 42.02,
+              "tp": 2831,
+              "fp": 213,
+              "fn": 7599
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 90.01,
+          "recall": 20.92,
+          "f1": 33.95,
+          "tp": 10323,
+          "fp": 1146,
+          "fn": 39029,
+          "bootstrap_95ci": {
+            "precision": [
+              87.36,
+              92.37
+            ],
+            "recall": [
+              15.2,
+              26.11
+            ],
+            "f1": [
+              25.99,
+              40.46
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 90.69,
+              "recall": 21.97,
+              "f1": 35.37,
+              "tp": 7879,
+              "fp": 809,
+              "fn": 27981
+            },
+            "small_lt6": {
+              "precision": 87.26,
+              "recall": 16.94,
+              "f1": 28.38,
+              "tp": 2254,
+              "fp": 329,
+              "fn": 11048
+            },
+            "large_gt8": {
+              "precision": 95.96,
+              "recall": 100.0,
+              "f1": 97.94,
+              "tp": 190,
+              "fp": 8,
+              "fn": 0
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 90.06,
+          "recall": 27.25,
+          "f1": 41.84,
+          "tp": 7493,
+          "fp": 827,
+          "fn": 20001,
+          "bootstrap_95ci": {
+            "precision": [
+              87.22,
+              92.24
+            ],
+            "recall": [
+              23.34,
+              30.77
+            ],
+            "f1": [
+              37.04,
+              46.03
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 91.12,
+              "recall": 35.95,
+              "f1": 51.56,
+              "tp": 5072,
+              "fp": 494,
+              "fn": 9038
+            },
+            "strong": {
+              "precision": 64.25,
+              "recall": 2.09,
+              "f1": 4.04,
+              "tp": 142,
+              "fp": 79,
+              "fn": 6661
+            },
+            "weak": {
+              "precision": 89.97,
+              "recall": 34.63,
+              "f1": 50.01,
+              "tp": 2279,
+              "fp": 254,
+              "fn": 4302
+            }
+          }
+        }
+      },
+      "2026": {
+        "best_val_epoch": 25,
+        "best_val_f1": 98.49,
+        "dsbi_test": {
+          "precision": 97.76,
+          "recall": 99.69,
+          "f1": 98.72,
+          "tp": 22557,
+          "fp": 517,
+          "fn": 70,
+          "strata": {
+            "normal": {
+              "precision": 97.76,
+              "recall": 99.69,
+              "f1": 98.72,
+              "tp": 22557,
+              "fp": 517,
+              "fn": 70
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 86.31,
+          "recall": 43.29,
+          "f1": 57.66,
+          "tp": 23333,
+          "fp": 3701,
+          "fn": 30572,
+          "bootstrap_95ci": {
+            "precision": [
+              84.69,
+              87.81
+            ],
+            "recall": [
+              39.33,
+              47.27
+            ],
+            "f1": [
+              53.93,
+              61.09
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 85.83,
+              "recall": 43.6,
+              "f1": 57.82,
+              "tp": 18953,
+              "fp": 3130,
+              "fn": 24522
+            },
+            "small_lt6": {
+              "precision": 88.47,
+              "recall": 41.99,
+              "f1": 56.95,
+              "tp": 4380,
+              "fp": 571,
+              "fn": 6050
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 91.27,
+          "recall": 28.87,
+          "f1": 43.87,
+          "tp": 14250,
+          "fp": 1363,
+          "fn": 35102,
+          "bootstrap_95ci": {
+            "precision": [
+              87.67,
+              93.83
+            ],
+            "recall": [
+              21.61,
+              36.75
+            ],
+            "f1": [
+              34.97,
+              52.6
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 91.21,
+              "recall": 33.55,
+              "f1": 49.06,
+              "tp": 12031,
+              "fp": 1159,
+              "fn": 23829
+            },
+            "small_lt6": {
+              "precision": 91.27,
+              "recall": 15.25,
+              "f1": 26.14,
+              "tp": 2029,
+              "fp": 194,
+              "fn": 11273
+            },
+            "large_gt8": {
+              "precision": 95.0,
+              "recall": 100.0,
+              "f1": 97.44,
+              "tp": 190,
+              "fp": 10,
+              "fn": 0
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 85.01,
+          "recall": 34.97,
+          "f1": 49.56,
+          "tp": 9616,
+          "fp": 1696,
+          "fn": 17878,
+          "bootstrap_95ci": {
+            "precision": [
+              82.43,
+              87.09
+            ],
+            "recall": [
+              29.52,
+              40.65
+            ],
+            "f1": [
+              43.45,
+              55.19
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 87.85,
+              "recall": 42.85,
+              "f1": 57.6,
+              "tp": 6046,
+              "fp": 836,
+              "fn": 8064
+            },
+            "strong": {
+              "precision": 60.31,
+              "recall": 8.69,
+              "f1": 15.19,
+              "tp": 591,
+              "fp": 389,
+              "fn": 6212
+            },
+            "weak": {
+              "precision": 86.35,
+              "recall": 45.27,
+              "f1": 59.4,
+              "tp": 2979,
+              "fp": 471,
+              "fn": 3602
+            }
+          }
+        }
+      }
+    }
+  },
+  "P3_Gauss_ZScore": {
+    "time_s": 604.1,
+    "aggregate_3seeds": {
+      "dsbi_test": {
+        "f1_mean": 95.39,
+        "f1_std": 4.53,
+        "p_mean": 91.85,
+        "r_mean": 99.65,
+        "per_seed_f1": [
+          88.99,
+          98.73,
+          98.45
+        ]
+      },
+      "angelina_books_43": {
+        "f1_mean": 61.25,
+        "f1_std": 11.73,
+        "p_mean": 87.64,
+        "r_mean": 48.82,
+        "per_seed_f1": [
+          44.75,
+          67.97,
+          71.02
+        ],
+        "small_lt6_f1_mean": 54.51,
+        "small_lt6_f1_std": 12.31,
+        "medium_6_8_f1_mean": 62.72,
+        "medium_6_8_f1_std": 11.6
+      },
+      "angelina_uploaded_50": {
+        "f1_mean": 41.48,
+        "f1_std": 9.57,
+        "p_mean": 89.29,
+        "r_mean": 27.57,
+        "per_seed_f1": [
+          28.59,
+          44.36,
+          51.49
+        ]
+      },
+      "angelina_stress_493": {
+        "f1_mean": 51.6,
+        "f1_std": 11.33,
+        "p_mean": 88.25,
+        "r_mean": 37.64,
+        "per_seed_f1": [
+          35.72,
+          57.74,
+          61.35
+        ]
+      }
+    },
+    "seed_runs": {
+      "42": {
+        "best_val_epoch": 18,
+        "best_val_f1": 88.19,
+        "dsbi_test": {
+          "precision": 80.31,
+          "recall": 99.79,
+          "f1": 88.99,
+          "tp": 22579,
+          "fp": 5537,
+          "fn": 48,
+          "strata": {
+            "normal": {
+              "precision": 80.31,
+              "recall": 99.79,
+              "f1": 88.99,
+              "tp": 22579,
+              "fp": 5537,
+              "fn": 48
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 90.18,
+          "recall": 29.76,
+          "f1": 44.75,
+          "tp": 16041,
+          "fp": 1747,
+          "fn": 37864,
+          "bootstrap_95ci": {
+            "precision": [
+              88.53,
+              91.69
+            ],
+            "recall": [
+              26.02,
+              33.42
+            ],
+            "f1": [
+              40.35,
+              48.81
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 89.7,
+              "recall": 31.3,
+              "f1": 46.4,
+              "tp": 13606,
+              "fp": 1563,
+              "fn": 29869
+            },
+            "small_lt6": {
+              "precision": 92.97,
+              "recall": 23.35,
+              "f1": 37.32,
+              "tp": 2435,
+              "fp": 184,
+              "fn": 7995
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 89.17,
+          "recall": 17.03,
+          "f1": 28.59,
+          "tp": 8403,
+          "fp": 1021,
+          "fn": 40949,
+          "bootstrap_95ci": {
+            "precision": [
+              86.91,
+              91.14
+            ],
+            "recall": [
+              11.33,
+              22.95
+            ],
+            "f1": [
+              20.08,
+              36.57
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 89.56,
+              "recall": 19.0,
+              "f1": 31.36,
+              "tp": 6815,
+              "fp": 794,
+              "fn": 29045
+            },
+            "small_lt6": {
+              "precision": 86.99,
+              "recall": 10.55,
+              "f1": 18.83,
+              "tp": 1404,
+              "fp": 210,
+              "fn": 11898
+            },
+            "large_gt8": {
+              "precision": 91.54,
+              "recall": 96.84,
+              "f1": 94.12,
+              "tp": 184,
+              "fp": 17,
+              "fn": 6
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 90.23,
+          "recall": 22.27,
+          "f1": 35.72,
+          "tp": 6123,
+          "fp": 663,
+          "fn": 21371,
+          "bootstrap_95ci": {
+            "precision": [
+              86.69,
+              92.75
+            ],
+            "recall": [
+              18.56,
+              26.11
+            ],
+            "f1": [
+              30.78,
+              40.49
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 90.22,
+              "recall": 28.77,
+              "f1": 43.63,
+              "tp": 4060,
+              "fp": 440,
+              "fn": 10050
+            },
+            "strong": {
+              "precision": 78.2,
+              "recall": 1.53,
+              "f1": 3.0,
+              "tp": 104,
+              "fp": 29,
+              "fn": 6699
+            },
+            "weak": {
+              "precision": 90.99,
+              "recall": 29.77,
+              "f1": 44.86,
+              "tp": 1959,
+              "fp": 194,
+              "fn": 4622
+            }
+          }
+        }
+      },
+      "100": {
+        "best_val_epoch": 12,
+        "best_val_f1": 98.45,
+        "dsbi_test": {
+          "precision": 98.03,
+          "recall": 99.43,
+          "f1": 98.73,
+          "tp": 22499,
+          "fp": 452,
+          "fn": 128,
+          "strata": {
+            "normal": {
+              "precision": 98.03,
+              "recall": 99.43,
+              "f1": 98.73,
+              "tp": 22499,
+              "fp": 452,
+              "fn": 128
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 89.32,
+          "recall": 54.86,
+          "f1": 67.97,
+          "tp": 29570,
+          "fp": 3536,
+          "fn": 24335,
+          "bootstrap_95ci": {
+            "precision": [
+              87.4,
+              90.98
+            ],
+            "recall": [
+              50.46,
+              59.12
+            ],
+            "f1": [
+              64.74,
+              70.89
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 88.61,
+              "recall": 57.21,
+              "f1": 69.53,
+              "tp": 24872,
+              "fp": 3197,
+              "fn": 18603
+            },
+            "small_lt6": {
+              "precision": 93.27,
+              "recall": 45.04,
+              "f1": 60.75,
+              "tp": 4698,
+              "fp": 339,
+              "fn": 5732
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 89.41,
+          "recall": 29.5,
+          "f1": 44.36,
+          "tp": 14557,
+          "fp": 1724,
+          "fn": 34795,
+          "bootstrap_95ci": {
+            "precision": [
+              85.79,
+              93.01
+            ],
+            "recall": [
+              21.31,
+              37.2
+            ],
+            "f1": [
+              34.35,
+              52.48
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 90.52,
+              "recall": 30.91,
+              "f1": 46.08,
+              "tp": 11083,
+              "fp": 1161,
+              "fn": 24777
+            },
+            "small_lt6": {
+              "precision": 85.59,
+              "recall": 24.74,
+              "f1": 38.39,
+              "tp": 3291,
+              "fp": 554,
+              "fn": 10011
+            },
+            "large_gt8": {
+              "precision": 95.31,
+              "recall": 96.32,
+              "f1": 95.81,
+              "tp": 183,
+              "fp": 9,
+              "fn": 7
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 89.86,
+          "recall": 42.54,
+          "f1": 57.74,
+          "tp": 11695,
+          "fp": 1319,
+          "fn": 15799,
+          "bootstrap_95ci": {
+            "precision": [
+              87.7,
+              91.77
+            ],
+            "recall": [
+              37.65,
+              46.83
+            ],
+            "f1": [
+              53.01,
+              61.75
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 90.52,
+              "recall": 54.61,
+              "f1": 68.12,
+              "tp": 7705,
+              "fp": 807,
+              "fn": 6405
+            },
+            "strong": {
+              "precision": 78.27,
+              "recall": 6.78,
+              "f1": 12.47,
+              "tp": 461,
+              "fp": 128,
+              "fn": 6342
+            },
+            "weak": {
+              "precision": 90.19,
+              "recall": 53.62,
+              "f1": 67.26,
+              "tp": 3529,
+              "fp": 384,
+              "fn": 3052
+            }
+          }
+        }
+      },
+      "2026": {
+        "best_val_epoch": 25,
+        "best_val_f1": 98.31,
+        "dsbi_test": {
+          "precision": 97.2,
+          "recall": 99.73,
+          "f1": 98.45,
+          "tp": 22566,
+          "fp": 650,
+          "fn": 61,
+          "strata": {
+            "normal": {
+              "precision": 97.2,
+              "recall": 99.73,
+              "f1": 98.45,
+              "tp": 22566,
+              "fp": 650,
+              "fn": 61
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 83.43,
+          "recall": 61.83,
+          "f1": 71.02,
+          "tp": 33329,
+          "fp": 6618,
+          "fn": 20576,
+          "bootstrap_95ci": {
+            "precision": [
+              81.3,
+              85.42
+            ],
+            "recall": [
+              57.77,
+              65.89
+            ],
+            "f1": [
+              68.39,
+              73.46
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 82.88,
+              "recall": 64.01,
+              "f1": 72.24,
+              "tp": 27829,
+              "fp": 5747,
+              "fn": 15646
+            },
+            "small_lt6": {
+              "precision": 86.33,
+              "recall": 52.73,
+              "f1": 65.47,
+              "tp": 5500,
+              "fp": 871,
+              "fn": 4930
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 89.3,
+          "recall": 36.18,
+          "f1": 51.49,
+          "tp": 17854,
+          "fp": 2139,
+          "fn": 31498,
+          "bootstrap_95ci": {
+            "precision": [
+              84.65,
+              93.26
+            ],
+            "recall": [
+              28.14,
+              43.9
+            ],
+            "f1": [
+              42.69,
+              59.08
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 90.33,
+              "recall": 38.9,
+              "f1": 54.38,
+              "tp": 13950,
+              "fp": 1494,
+              "fn": 21910
+            },
+            "small_lt6": {
+              "precision": 85.32,
+              "recall": 27.93,
+              "f1": 42.08,
+              "tp": 3715,
+              "fp": 639,
+              "fn": 9587
+            },
+            "large_gt8": {
+              "precision": 96.92,
+              "recall": 99.47,
+              "f1": 98.18,
+              "tp": 189,
+              "fp": 6,
+              "fn": 1
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 84.67,
+          "recall": 48.1,
+          "f1": 61.35,
+          "tp": 13225,
+          "fp": 2394,
+          "fn": 14269,
+          "bootstrap_95ci": {
+            "precision": [
+              82.45,
+              86.56
+            ],
+            "recall": [
+              42.93,
+              52.81
+            ],
+            "f1": [
+              56.85,
+              65.16
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 85.83,
+              "recall": 61.82,
+              "f1": 71.87,
+              "tp": 8723,
+              "fp": 1440,
+              "fn": 5387
+            },
+            "strong": {
+              "precision": 77.5,
+              "recall": 6.48,
+              "f1": 11.96,
+              "tp": 441,
+              "fp": 128,
+              "fn": 6362
+            },
+            "weak": {
+              "precision": 83.1,
+              "recall": 61.71,
+              "f1": 70.82,
+              "tp": 4061,
+              "fp": 826,
+              "fn": 2520
+            }
+          }
+        }
+      }
+    }
+  },
+  "P4_Gauss_AddLap_ZScore": {
+    "time_s": 667.6,
+    "aggregate_3seeds": {
+      "dsbi_test": {
+        "f1_mean": 95.07,
+        "f1_std": 4.94,
+        "p_mean": 91.21,
+        "r_mean": 99.78,
+        "per_seed_f1": [
+          88.08,
+          98.56,
+          98.57
+        ]
+      },
+      "angelina_books_43": {
+        "f1_mean": 65.44,
+        "f1_std": 5.22,
+        "p_mean": 84.14,
+        "r_mean": 54.26,
+        "per_seed_f1": [
+          58.62,
+          66.41,
+          71.3
+        ],
+        "small_lt6_f1_mean": 61.56,
+        "small_lt6_f1_std": 5.07,
+        "medium_6_8_f1_mean": 66.3,
+        "medium_6_8_f1_std": 5.25
+      },
+      "angelina_uploaded_50": {
+        "f1_mean": 47.36,
+        "f1_std": 5.6,
+        "p_mean": 88.04,
+        "r_mean": 32.62,
+        "per_seed_f1": [
+          41.78,
+          45.27,
+          55.02
+        ]
+      },
+      "angelina_stress_493": {
+        "f1_mean": 56.27,
+        "f1_std": 6.02,
+        "p_mean": 83.29,
+        "r_mean": 43.26,
+        "per_seed_f1": [
+          48.84,
+          56.4,
+          63.58
+        ]
+      }
+    },
+    "seed_runs": {
+      "42": {
+        "best_val_epoch": 18,
+        "best_val_f1": 87.4,
+        "dsbi_test": {
+          "precision": 78.78,
+          "recall": 99.86,
+          "f1": 88.08,
+          "tp": 22596,
+          "fp": 6086,
+          "fn": 31,
+          "strata": {
+            "normal": {
+              "precision": 78.78,
+              "recall": 99.86,
+              "f1": 88.08,
+              "tp": 22596,
+              "fp": 6086,
+              "fn": 31
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 88.42,
+          "recall": 43.84,
+          "f1": 58.62,
+          "tp": 23634,
+          "fp": 3095,
+          "fn": 30271,
+          "bootstrap_95ci": {
+            "precision": [
+              86.93,
+              89.9
+            ],
+            "recall": [
+              40.63,
+              47.1
+            ],
+            "f1": [
+              55.8,
+              61.32
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 88.06,
+              "recall": 44.77,
+              "f1": 59.36,
+              "tp": 19465,
+              "fp": 2638,
+              "fn": 24010
+            },
+            "small_lt6": {
+              "precision": 90.12,
+              "recall": 39.97,
+              "f1": 55.38,
+              "tp": 4169,
+              "fp": 457,
+              "fn": 6261
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 89.71,
+          "recall": 27.23,
+          "f1": 41.78,
+          "tp": 13438,
+          "fp": 1542,
+          "fn": 35914,
+          "bootstrap_95ci": {
+            "precision": [
+              88.05,
+              91.42
+            ],
+            "recall": [
+              20.11,
+              34.6
+            ],
+            "f1": [
+              32.81,
+              50.13
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 89.83,
+              "recall": 30.71,
+              "f1": 45.77,
+              "tp": 11013,
+              "fp": 1247,
+              "fn": 24847
+            },
+            "small_lt6": {
+              "precision": 89.24,
+              "recall": 16.96,
+              "f1": 28.5,
+              "tp": 2256,
+              "fp": 272,
+              "fn": 11046
+            },
+            "large_gt8": {
+              "precision": 88.02,
+              "recall": 88.95,
+              "f1": 88.48,
+              "tp": 169,
+              "fp": 23,
+              "fn": 21
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 88.14,
+          "recall": 33.77,
+          "f1": 48.84,
+          "tp": 9286,
+          "fp": 1249,
+          "fn": 18208,
+          "bootstrap_95ci": {
+            "precision": [
+              85.9,
+              90.11
+            ],
+            "recall": [
+              29.77,
+              37.67
+            ],
+            "f1": [
+              44.58,
+              52.84
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 89.07,
+              "recall": 44.76,
+              "f1": 59.58,
+              "tp": 6316,
+              "fp": 775,
+              "fn": 7794
+            },
+            "strong": {
+              "precision": 69.4,
+              "recall": 3.23,
+              "f1": 6.18,
+              "tp": 220,
+              "fp": 97,
+              "fn": 6583
+            },
+            "weak": {
+              "precision": 87.94,
+              "recall": 41.79,
+              "f1": 56.65,
+              "tp": 2750,
+              "fp": 377,
+              "fn": 3831
+            }
+          }
+        }
+      },
+      "100": {
+        "best_val_epoch": 18,
+        "best_val_f1": 98.51,
+        "dsbi_test": {
+          "precision": 97.37,
+          "recall": 99.78,
+          "f1": 98.56,
+          "tp": 22577,
+          "fp": 611,
+          "fn": 50,
+          "strata": {
+            "normal": {
+              "precision": 97.37,
+              "recall": 99.78,
+              "f1": 98.56,
+              "tp": 22577,
+              "fp": 611,
+              "fn": 50
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 82.47,
+          "recall": 55.58,
+          "f1": 66.41,
+          "tp": 29961,
+          "fp": 6367,
+          "fn": 23944,
+          "bootstrap_95ci": {
+            "precision": [
+              80.22,
+              84.43
+            ],
+            "recall": [
+              51.65,
+              59.3
+            ],
+            "f1": [
+              63.68,
+              68.9
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 81.69,
+              "recall": 57.48,
+              "f1": 67.48,
+              "tp": 24989,
+              "fp": 5600,
+              "fn": 18486
+            },
+            "small_lt6": {
+              "precision": 86.64,
+              "recall": 47.67,
+              "f1": 61.5,
+              "tp": 4972,
+              "fp": 767,
+              "fn": 5458
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 85.69,
+          "recall": 30.76,
+          "f1": 45.27,
+          "tp": 15180,
+          "fp": 2534,
+          "fn": 34172,
+          "bootstrap_95ci": {
+            "precision": [
+              81.62,
+              89.48
+            ],
+            "recall": [
+              22.8,
+              38.27
+            ],
+            "f1": [
+              36.03,
+              53.17
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 86.28,
+              "recall": 32.91,
+              "f1": 47.64,
+              "tp": 11800,
+              "fp": 1877,
+              "fn": 24060
+            },
+            "small_lt6": {
+              "precision": 83.13,
+              "recall": 24.01,
+              "f1": 37.26,
+              "tp": 3194,
+              "fp": 648,
+              "fn": 10108
+            },
+            "large_gt8": {
+              "precision": 95.38,
+              "recall": 97.89,
+              "f1": 96.62,
+              "tp": 186,
+              "fp": 9,
+              "fn": 4
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 82.96,
+          "recall": 42.72,
+          "f1": 56.4,
+          "tp": 11745,
+          "fp": 2413,
+          "fn": 15749,
+          "bootstrap_95ci": {
+            "precision": [
+              79.51,
+              85.8
+            ],
+            "recall": [
+              37.75,
+              47.22
+            ],
+            "f1": [
+              51.43,
+              60.48
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 84.87,
+              "recall": 55.12,
+              "f1": 66.84,
+              "tp": 7778,
+              "fp": 1387,
+              "fn": 6332
+            },
+            "strong": {
+              "precision": 68.64,
+              "recall": 8.01,
+              "f1": 14.35,
+              "tp": 545,
+              "fp": 249,
+              "fn": 6258
+            },
+            "weak": {
+              "precision": 81.5,
+              "recall": 52.0,
+              "f1": 63.49,
+              "tp": 3422,
+              "fp": 777,
+              "fn": 3159
+            }
+          }
+        }
+      },
+      "2026": {
+        "best_val_epoch": 25,
+        "best_val_f1": 98.45,
+        "dsbi_test": {
+          "precision": 97.48,
+          "recall": 99.69,
+          "f1": 98.57,
+          "tp": 22556,
+          "fp": 582,
+          "fn": 71,
+          "strata": {
+            "normal": {
+              "precision": 97.48,
+              "recall": 99.69,
+              "f1": 98.57,
+              "tp": 22556,
+              "fp": 582,
+              "fn": 71
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 81.54,
+          "recall": 63.35,
+          "f1": 71.3,
+          "tp": 34147,
+          "fp": 7731,
+          "fn": 19758,
+          "bootstrap_95ci": {
+            "precision": [
+              78.79,
+              84.0
+            ],
+            "recall": [
+              59.69,
+              67.18
+            ],
+            "f1": [
+              69.11,
+              73.44
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 80.54,
+              "recall": 65.2,
+              "f1": 72.06,
+              "tp": 28347,
+              "fp": 6851,
+              "fn": 15128
+            },
+            "small_lt6": {
+              "precision": 86.83,
+              "recall": 55.61,
+              "f1": 67.8,
+              "tp": 5800,
+              "fp": 880,
+              "fn": 4630
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 88.73,
+          "recall": 39.87,
+          "f1": 55.02,
+          "tp": 19679,
+          "fp": 2499,
+          "fn": 29673,
+          "bootstrap_95ci": {
+            "precision": [
+              83.79,
+              92.99
+            ],
+            "recall": [
+              31.18,
+              47.97
+            ],
+            "f1": [
+              46.08,
+              62.3
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 89.97,
+              "recall": 43.31,
+              "f1": 58.47,
+              "tp": 15531,
+              "fp": 1732,
+              "fn": 20329
+            },
+            "small_lt6": {
+              "precision": 83.89,
+              "recall": 29.76,
+              "f1": 43.94,
+              "tp": 3959,
+              "fp": 760,
+              "fn": 9343
+            },
+            "large_gt8": {
+              "precision": 96.43,
+              "recall": 99.47,
+              "f1": 97.93,
+              "tp": 189,
+              "fp": 7,
+              "fn": 1
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 78.78,
+          "recall": 53.3,
+          "f1": 63.58,
+          "tp": 14655,
+          "fp": 3948,
+          "fn": 12839,
+          "bootstrap_95ci": {
+            "precision": [
+              76.53,
+              80.92
+            ],
+            "recall": [
+              48.53,
+              57.5
+            ],
+            "f1": [
+              59.82,
+              66.68
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 84.27,
+              "recall": 62.08,
+              "f1": 71.49,
+              "tp": 8759,
+              "fp": 1635,
+              "fn": 5351
+            },
+            "strong": {
+              "precision": 59.08,
+              "recall": 28.99,
+              "f1": 38.89,
+              "tp": 1972,
+              "fp": 1366,
+              "fn": 4831
+            },
+            "weak": {
+              "precision": 80.56,
+              "recall": 59.63,
+              "f1": 68.53,
+              "tp": 3924,
+              "fp": 947,
+              "fn": 2657
+            }
+          }
+        }
+      }
+    }
+  },
+  "P5_Gauss_SubLap_ZScore": {
+    "time_s": 589.6,
+    "aggregate_3seeds": {
+      "dsbi_test": {
+        "f1_mean": 98.58,
+        "f1_std": 0.04,
+        "p_mean": 97.49,
+        "r_mean": 99.69,
+        "per_seed_f1": [
+          98.61,
+          98.52,
+          98.61
+        ]
+      },
+      "angelina_books_43": {
+        "f1_mean": 61.9,
+        "f1_std": 5.97,
+        "p_mean": 88.25,
+        "r_mean": 48.25,
+        "per_seed_f1": [
+          54.29,
+          62.55,
+          68.87
+        ],
+        "small_lt6_f1_mean": 54.94,
+        "small_lt6_f1_std": 7.35,
+        "medium_6_8_f1_mean": 63.42,
+        "medium_6_8_f1_std": 5.67
+      },
+      "angelina_uploaded_50": {
+        "f1_mean": 44.87,
+        "f1_std": 5.8,
+        "p_mean": 89.0,
+        "r_mean": 30.21,
+        "per_seed_f1": [
+          37.81,
+          44.79,
+          52.02
+        ]
+      },
+      "angelina_stress_493": {
+        "f1_mean": 52.41,
+        "f1_std": 7.32,
+        "p_mean": 87.72,
+        "r_mean": 38.03,
+        "per_seed_f1": [
+          42.61,
+          54.45,
+          60.18
+        ]
+      }
+    },
+    "seed_runs": {
+      "42": {
+        "best_val_epoch": 20,
+        "best_val_f1": 98.53,
+        "dsbi_test": {
+          "precision": 97.51,
+          "recall": 99.73,
+          "f1": 98.61,
+          "tp": 22565,
+          "fp": 576,
+          "fn": 62,
+          "strata": {
+            "normal": {
+              "precision": 97.51,
+              "recall": 99.73,
+              "f1": 98.61,
+              "tp": 22565,
+              "fp": 576,
+              "fn": 62
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 91.76,
+          "recall": 38.55,
+          "f1": 54.29,
+          "tp": 20781,
+          "fp": 1866,
+          "fn": 33124,
+          "bootstrap_95ci": {
+            "precision": [
+              90.21,
+              93.09
+            ],
+            "recall": [
+              34.84,
+              42.46
+            ],
+            "f1": [
+              50.6,
+              58.0
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 91.36,
+              "recall": 40.54,
+              "f1": 56.16,
+              "tp": 17626,
+              "fp": 1666,
+              "fn": 25849
+            },
+            "small_lt6": {
+              "precision": 94.04,
+              "recall": 30.25,
+              "f1": 45.77,
+              "tp": 3155,
+              "fp": 200,
+              "fn": 7275
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 90.2,
+          "recall": 23.92,
+          "f1": 37.81,
+          "tp": 11806,
+          "fp": 1283,
+          "fn": 37546,
+          "bootstrap_95ci": {
+            "precision": [
+              86.47,
+              93.53
+            ],
+            "recall": [
+              17.01,
+              30.79
+            ],
+            "f1": [
+              28.56,
+              45.99
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 90.03,
+              "recall": 26.24,
+              "f1": 40.64,
+              "tp": 9410,
+              "fp": 1042,
+              "fn": 26450
+            },
+            "small_lt6": {
+              "precision": 90.43,
+              "recall": 16.62,
+              "f1": 28.08,
+              "tp": 2211,
+              "fp": 234,
+              "fn": 11091
+            },
+            "large_gt8": {
+              "precision": 96.35,
+              "recall": 97.37,
+              "f1": 96.86,
+              "tp": 185,
+              "fp": 7,
+              "fn": 5
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 91.55,
+          "recall": 27.77,
+          "f1": 42.61,
+          "tp": 7635,
+          "fp": 705,
+          "fn": 19859,
+          "bootstrap_95ci": {
+            "precision": [
+              89.03,
+              93.57
+            ],
+            "recall": [
+              24.11,
+              31.42
+            ],
+            "f1": [
+              38.03,
+              46.85
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 92.34,
+              "recall": 35.99,
+              "f1": 51.79,
+              "tp": 5078,
+              "fp": 421,
+              "fn": 9032
+            },
+            "strong": {
+              "precision": 77.85,
+              "recall": 3.41,
+              "f1": 6.53,
+              "tp": 232,
+              "fp": 66,
+              "fn": 6571
+            },
+            "weak": {
+              "precision": 91.43,
+              "recall": 35.33,
+              "f1": 50.96,
+              "tp": 2325,
+              "fp": 218,
+              "fn": 4256
+            }
+          }
+        }
+      },
+      "100": {
+        "best_val_epoch": 22,
+        "best_val_f1": 98.46,
+        "dsbi_test": {
+          "precision": 97.34,
+          "recall": 99.73,
+          "f1": 98.52,
+          "tp": 22567,
+          "fp": 616,
+          "fn": 60,
+          "strata": {
+            "normal": {
+              "precision": 97.34,
+              "recall": 99.73,
+              "f1": 98.52,
+              "tp": 22567,
+              "fp": 616,
+              "fn": 60
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 86.61,
+          "recall": 48.95,
+          "f1": 62.55,
+          "tp": 26387,
+          "fp": 4079,
+          "fn": 27518,
+          "bootstrap_95ci": {
+            "precision": [
+              83.86,
+              89.13
+            ],
+            "recall": [
+              44.58,
+              53.1
+            ],
+            "f1": [
+              59.03,
+              65.75
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 85.61,
+              "recall": 51.23,
+              "f1": 64.1,
+              "tp": 22273,
+              "fp": 3743,
+              "fn": 21202
+            },
+            "small_lt6": {
+              "precision": 92.45,
+              "recall": 39.44,
+              "f1": 55.3,
+              "tp": 4114,
+              "fp": 336,
+              "fn": 6316
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 85.7,
+          "recall": 30.32,
+          "f1": 44.79,
+          "tp": 14962,
+          "fp": 2497,
+          "fn": 34390,
+          "bootstrap_95ci": {
+            "precision": [
+              81.66,
+              89.45
+            ],
+            "recall": [
+              22.9,
+              37.17
+            ],
+            "f1": [
+              36.1,
+              51.94
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 86.61,
+              "recall": 31.94,
+              "f1": 46.67,
+              "tp": 11453,
+              "fp": 1770,
+              "fn": 24407
+            },
+            "small_lt6": {
+              "precision": 82.26,
+              "recall": 24.96,
+              "f1": 38.3,
+              "tp": 3320,
+              "fp": 716,
+              "fn": 9982
+            },
+            "large_gt8": {
+              "precision": 94.5,
+              "recall": 99.47,
+              "f1": 96.92,
+              "tp": 189,
+              "fp": 11,
+              "fn": 1
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 86.94,
+          "recall": 39.64,
+          "f1": 54.45,
+          "tp": 10899,
+          "fp": 1637,
+          "fn": 16595,
+          "bootstrap_95ci": {
+            "precision": [
+              83.25,
+              89.78
+            ],
+            "recall": [
+              34.53,
+              44.24
+            ],
+            "f1": [
+              48.88,
+              59.06
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 89.25,
+              "recall": 50.18,
+              "f1": 64.24,
+              "tp": 7081,
+              "fp": 853,
+              "fn": 7029
+            },
+            "strong": {
+              "precision": 70.21,
+              "recall": 10.01,
+              "f1": 17.52,
+              "tp": 681,
+              "fp": 289,
+              "fn": 6122
+            },
+            "weak": {
+              "precision": 86.37,
+              "recall": 47.67,
+              "f1": 61.43,
+              "tp": 3137,
+              "fp": 495,
+              "fn": 3444
+            }
+          }
+        }
+      },
+      "2026": {
+        "best_val_epoch": 25,
+        "best_val_f1": 98.48,
+        "dsbi_test": {
+          "precision": 97.63,
+          "recall": 99.62,
+          "f1": 98.61,
+          "tp": 22540,
+          "fp": 547,
+          "fn": 87,
+          "strata": {
+            "normal": {
+              "precision": 97.63,
+              "recall": 99.62,
+              "f1": 98.61,
+              "tp": 22540,
+              "fp": 547,
+              "fn": 87
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 86.38,
+          "recall": 57.26,
+          "f1": 68.87,
+          "tp": 30867,
+          "fp": 4867,
+          "fn": 23038,
+          "bootstrap_95ci": {
+            "precision": [
+              84.89,
+              87.66
+            ],
+            "recall": [
+              53.37,
+              61.06
+            ],
+            "f1": [
+              66.11,
+              71.49
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 85.98,
+              "recall": 59.04,
+              "f1": 70.01,
+              "tp": 25667,
+              "fp": 4185,
+              "fn": 17808
+            },
+            "small_lt6": {
+              "precision": 88.41,
+              "recall": 49.86,
+              "f1": 63.76,
+              "tp": 5200,
+              "fp": 682,
+              "fn": 5230
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 91.09,
+          "recall": 36.4,
+          "f1": 52.02,
+          "tp": 17965,
+          "fp": 1757,
+          "fn": 31387,
+          "bootstrap_95ci": {
+            "precision": [
+              88.63,
+              93.3
+            ],
+            "recall": [
+              29.14,
+              43.58
+            ],
+            "f1": [
+              44.13,
+              59.0
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 92.0,
+              "recall": 40.16,
+              "f1": 55.92,
+              "tp": 14403,
+              "fp": 1252,
+              "fn": 21457
+            },
+            "small_lt6": {
+              "precision": 87.18,
+              "recall": 25.36,
+              "f1": 39.3,
+              "tp": 3374,
+              "fp": 496,
+              "fn": 9928
+            },
+            "large_gt8": {
+              "precision": 95.43,
+              "recall": 98.95,
+              "f1": 97.16,
+              "tp": 188,
+              "fp": 9,
+              "fn": 2
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 84.67,
+          "recall": 46.68,
+          "f1": 60.18,
+          "tp": 12834,
+          "fp": 2324,
+          "fn": 14660,
+          "bootstrap_95ci": {
+            "precision": [
+              82.43,
+              86.54
+            ],
+            "recall": [
+              41.69,
+              51.06
+            ],
+            "f1": [
+              55.78,
+              63.9
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 87.32,
+              "recall": 57.91,
+              "f1": 69.64,
+              "tp": 8171,
+              "fp": 1186,
+              "fn": 5939
+            },
+            "strong": {
+              "precision": 69.27,
+              "recall": 15.01,
+              "f1": 24.67,
+              "tp": 1021,
+              "fp": 453,
+              "fn": 5782
+            },
+            "weak": {
+              "precision": 84.17,
+              "recall": 55.34,
+              "f1": 66.78,
+              "tp": 3642,
+              "fp": 685,
+              "fn": 2939
+            }
+          }
+        }
+      }
+    }
+  },
+  "P6_CLAHE_ZScore": {
+    "time_s": 503.2,
+    "aggregate_3seeds": {
+      "dsbi_test": {
+        "f1_mean": 98.54,
+        "f1_std": 0.1,
+        "p_mean": 97.48,
+        "r_mean": 99.63,
+        "per_seed_f1": [
+          98.53,
+          98.67,
+          98.43
+        ]
+      },
+      "angelina_books_43": {
+        "f1_mean": 56.46,
+        "f1_std": 8.25,
+        "p_mean": 89.7,
+        "r_mean": 41.94,
+        "per_seed_f1": [
+          48.5,
+          53.05,
+          67.82
+        ],
+        "small_lt6_f1_mean": 49.37,
+        "small_lt6_f1_std": 8.41,
+        "medium_6_8_f1_mean": 58.02,
+        "medium_6_8_f1_std": 8.2
+      },
+      "angelina_uploaded_50": {
+        "f1_mean": 39.65,
+        "f1_std": 8.24,
+        "p_mean": 92.07,
+        "r_mean": 25.72,
+        "per_seed_f1": [
+          35.0,
+          32.71,
+          51.23
+        ]
+      },
+      "angelina_stress_493": {
+        "f1_mean": 43.58,
+        "f1_std": 8.73,
+        "p_mean": 89.02,
+        "r_mean": 29.42,
+        "per_seed_f1": [
+          34.56,
+          40.79,
+          55.39
+        ]
+      }
+    },
+    "seed_runs": {
+      "42": {
+        "best_val_epoch": 24,
+        "best_val_f1": 98.48,
+        "dsbi_test": {
+          "precision": 97.45,
+          "recall": 99.63,
+          "f1": 98.53,
+          "tp": 22544,
+          "fp": 590,
+          "fn": 83,
+          "strata": {
+            "normal": {
+              "precision": 97.45,
+              "recall": 99.63,
+              "f1": 98.53,
+              "tp": 22544,
+              "fp": 590,
+              "fn": 83
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 89.65,
+          "recall": 33.24,
+          "f1": 48.5,
+          "tp": 17920,
+          "fp": 2068,
+          "fn": 35985,
+          "bootstrap_95ci": {
+            "precision": [
+              87.21,
+              91.61
+            ],
+            "recall": [
+              29.69,
+              37.2
+            ],
+            "f1": [
+              44.62,
+              52.56
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 89.11,
+              "recall": 34.75,
+              "f1": 50.0,
+              "tp": 15107,
+              "fp": 1847,
+              "fn": 28368
+            },
+            "small_lt6": {
+              "precision": 92.72,
+              "recall": 26.97,
+              "f1": 41.79,
+              "tp": 2813,
+              "fp": 221,
+              "fn": 7617
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 93.21,
+          "recall": 21.54,
+          "f1": 35.0,
+          "tp": 10632,
+          "fp": 774,
+          "fn": 38720,
+          "bootstrap_95ci": {
+            "precision": [
+              91.27,
+              94.77
+            ],
+            "recall": [
+              15.48,
+              27.72
+            ],
+            "f1": [
+              26.45,
+              42.84
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 93.9,
+              "recall": 24.16,
+              "f1": 38.44,
+              "tp": 8665,
+              "fp": 563,
+              "fn": 27195
+            },
+            "small_lt6": {
+              "precision": 89.64,
+              "recall": 13.4,
+              "f1": 23.31,
+              "tp": 1782,
+              "fp": 206,
+              "fn": 11520
+            },
+            "large_gt8": {
+              "precision": 97.37,
+              "recall": 97.37,
+              "f1": 97.37,
+              "tp": 185,
+              "fp": 5,
+              "fn": 5
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 88.33,
+          "recall": 21.48,
+          "f1": 34.56,
+          "tp": 5906,
+          "fp": 780,
+          "fn": 21588,
+          "bootstrap_95ci": {
+            "precision": [
+              83.8,
+              92.0
+            ],
+            "recall": [
+              18.01,
+              24.84
+            ],
+            "f1": [
+              29.73,
+              38.83
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 89.05,
+              "recall": 30.44,
+              "f1": 45.37,
+              "tp": 4295,
+              "fp": 528,
+              "fn": 9815
+            },
+            "strong": {
+              "precision": 75.75,
+              "recall": 4.09,
+              "f1": 7.75,
+              "tp": 278,
+              "fp": 89,
+              "fn": 6525
+            },
+            "weak": {
+              "precision": 89.1,
+              "recall": 20.26,
+              "f1": 33.01,
+              "tp": 1333,
+              "fp": 163,
+              "fn": 5248
+            }
+          }
+        }
+      },
+      "100": {
+        "best_val_epoch": 19,
+        "best_val_f1": 98.63,
+        "dsbi_test": {
+          "precision": 97.75,
+          "recall": 99.6,
+          "f1": 98.67,
+          "tp": 22536,
+          "fp": 518,
+          "fn": 91,
+          "strata": {
+            "normal": {
+              "precision": 97.75,
+              "recall": 99.6,
+              "f1": 98.67,
+              "tp": 22536,
+              "fp": 518,
+              "fn": 91
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 91.58,
+          "recall": 37.35,
+          "f1": 53.05,
+          "tp": 20131,
+          "fp": 1852,
+          "fn": 33774,
+          "bootstrap_95ci": {
+            "precision": [
+              89.97,
+              92.94
+            ],
+            "recall": [
+              33.94,
+              40.84
+            ],
+            "f1": [
+              49.69,
+              56.46
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 91.07,
+              "recall": 39.17,
+              "f1": 54.78,
+              "tp": 17031,
+              "fp": 1670,
+              "fn": 26444
+            },
+            "small_lt6": {
+              "precision": 94.45,
+              "recall": 29.72,
+              "f1": 45.22,
+              "tp": 3100,
+              "fp": 182,
+              "fn": 7330
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 92.58,
+          "recall": 19.87,
+          "f1": 32.71,
+          "tp": 9805,
+          "fp": 786,
+          "fn": 39547,
+          "bootstrap_95ci": {
+            "precision": [
+              90.43,
+              94.36
+            ],
+            "recall": [
+              14.17,
+              25.94
+            ],
+            "f1": [
+              24.53,
+              40.52
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 93.19,
+              "recall": 22.24,
+              "f1": 35.91,
+              "tp": 7975,
+              "fp": 583,
+              "fn": 27885
+            },
+            "small_lt6": {
+              "precision": 89.47,
+              "recall": 12.4,
+              "f1": 21.78,
+              "tp": 1649,
+              "fp": 194,
+              "fn": 11653
+            },
+            "large_gt8": {
+              "precision": 95.26,
+              "recall": 95.26,
+              "f1": 95.26,
+              "tp": 181,
+              "fp": 9,
+              "fn": 9
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 91.1,
+          "recall": 26.27,
+          "f1": 40.79,
+          "tp": 7224,
+          "fp": 706,
+          "fn": 20270,
+          "bootstrap_95ci": {
+            "precision": [
+              88.0,
+              93.78
+            ],
+            "recall": [
+              22.84,
+              29.17
+            ],
+            "f1": [
+              36.35,
+              44.31
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 91.52,
+              "recall": 35.42,
+              "f1": 51.08,
+              "tp": 4998,
+              "fp": 463,
+              "fn": 9112
+            },
+            "strong": {
+              "precision": 81.85,
+              "recall": 2.98,
+              "f1": 5.76,
+              "tp": 203,
+              "fp": 45,
+              "fn": 6600
+            },
+            "weak": {
+              "precision": 91.09,
+              "recall": 30.74,
+              "f1": 45.97,
+              "tp": 2023,
+              "fp": 198,
+              "fn": 4558
+            }
+          }
+        }
+      },
+      "2026": {
+        "best_val_epoch": 22,
+        "best_val_f1": 98.38,
+        "dsbi_test": {
+          "precision": 97.24,
+          "recall": 99.65,
+          "f1": 98.43,
+          "tp": 22548,
+          "fp": 641,
+          "fn": 79,
+          "strata": {
+            "normal": {
+              "precision": 97.24,
+              "recall": 99.65,
+              "f1": 98.43,
+              "tp": 22548,
+              "fp": 641,
+              "fn": 79
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 87.86,
+          "recall": 55.22,
+          "f1": 67.82,
+          "tp": 29769,
+          "fp": 4113,
+          "fn": 24136,
+          "bootstrap_95ci": {
+            "precision": [
+              85.63,
+              89.89
+            ],
+            "recall": [
+              51.89,
+              58.48
+            ],
+            "f1": [
+              65.46,
+              70.01
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 87.14,
+              "recall": 57.5,
+              "f1": 69.28,
+              "tp": 24996,
+              "fp": 3690,
+              "fn": 18479
+            },
+            "small_lt6": {
+              "precision": 91.86,
+              "recall": 45.76,
+              "f1": 61.09,
+              "tp": 4773,
+              "fp": 423,
+              "fn": 5657
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 90.41,
+          "recall": 35.74,
+          "f1": 51.23,
+          "tp": 17637,
+          "fp": 1870,
+          "fn": 31715,
+          "bootstrap_95ci": {
+            "precision": [
+              88.07,
+              92.54
+            ],
+            "recall": [
+              28.28,
+              43.44
+            ],
+            "f1": [
+              43.05,
+              58.9
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 90.37,
+              "recall": 39.64,
+              "f1": 55.11,
+              "tp": 14214,
+              "fp": 1514,
+              "fn": 21646
+            },
+            "small_lt6": {
+              "precision": 90.31,
+              "recall": 24.32,
+              "f1": 38.32,
+              "tp": 3235,
+              "fp": 347,
+              "fn": 10067
+            },
+            "large_gt8": {
+              "precision": 95.43,
+              "recall": 98.95,
+              "f1": 97.16,
+              "tp": 188,
+              "fp": 9,
+              "fn": 2
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 87.62,
+          "recall": 40.5,
+          "f1": 55.39,
+          "tp": 11134,
+          "fp": 1573,
+          "fn": 16360,
+          "bootstrap_95ci": {
+            "precision": [
+              85.01,
+              89.95
+            ],
+            "recall": [
+              36.43,
+              44.17
+            ],
+            "f1": [
+              51.17,
+              58.93
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 89.39,
+              "recall": 54.44,
+              "f1": 67.67,
+              "tp": 7682,
+              "fp": 912,
+              "fn": 6428
+            },
+            "strong": {
+              "precision": 72.3,
+              "recall": 12.51,
+              "f1": 21.33,
+              "tp": 851,
+              "fp": 326,
+              "fn": 5952
+            },
+            "weak": {
+              "precision": 88.59,
+              "recall": 39.52,
+              "f1": 54.66,
+              "tp": 2601,
+              "fp": 335,
+              "fn": 3980
+            }
+          }
+        }
+      }
+    }
+  },
+  "P7_Full_Composite": {
+    "time_s": 516.0,
+    "aggregate_3seeds": {
+      "dsbi_test": {
+        "f1_mean": 98.59,
+        "f1_std": 0.12,
+        "p_mean": 97.52,
+        "r_mean": 99.67,
+        "per_seed_f1": [
+          98.71,
+          98.62,
+          98.43
+        ]
+      },
+      "angelina_books_43": {
+        "f1_mean": 59.91,
+        "f1_std": 8.7,
+        "p_mean": 87.61,
+        "r_mean": 46.5,
+        "per_seed_f1": [
+          48.59,
+          61.4,
+          69.74
+        ],
+        "small_lt6_f1_mean": 56.4,
+        "small_lt6_f1_std": 8.66,
+        "medium_6_8_f1_mean": 60.71,
+        "medium_6_8_f1_std": 8.72
+      },
+      "angelina_uploaded_50": {
+        "f1_mean": 41.35,
+        "f1_std": 6.69,
+        "p_mean": 91.61,
+        "r_mean": 26.98,
+        "per_seed_f1": [
+          35.26,
+          38.12,
+          50.66
+        ]
+      },
+      "angelina_stress_493": {
+        "f1_mean": 48.75,
+        "f1_std": 7.43,
+        "p_mean": 87.41,
+        "r_mean": 34.37,
+        "per_seed_f1": [
+          39.85,
+          48.38,
+          58.03
+        ]
+      }
+    },
+    "seed_runs": {
+      "42": {
+        "best_val_epoch": 24,
+        "best_val_f1": 98.56,
+        "dsbi_test": {
+          "precision": 97.82,
+          "recall": 99.61,
+          "f1": 98.71,
+          "tp": 22539,
+          "fp": 502,
+          "fn": 88,
+          "strata": {
+            "normal": {
+              "precision": 97.82,
+              "recall": 99.61,
+              "f1": 98.71,
+              "tp": 22539,
+              "fp": 502,
+              "fn": 88
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 88.27,
+          "recall": 33.52,
+          "f1": 48.59,
+          "tp": 18071,
+          "fp": 2401,
+          "fn": 35834,
+          "bootstrap_95ci": {
+            "precision": [
+              86.4,
+              89.93
+            ],
+            "recall": [
+              30.84,
+              36.37
+            ],
+            "f1": [
+              45.66,
+              51.63
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 87.99,
+              "recall": 34.17,
+              "f1": 49.23,
+              "tp": 14857,
+              "fp": 2027,
+              "fn": 28618
+            },
+            "small_lt6": {
+              "precision": 89.58,
+              "recall": 30.81,
+              "f1": 45.86,
+              "tp": 3214,
+              "fp": 374,
+              "fn": 7216
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 91.43,
+          "recall": 21.84,
+          "f1": 35.26,
+          "tp": 10779,
+          "fp": 1010,
+          "fn": 38573,
+          "bootstrap_95ci": {
+            "precision": [
+              89.34,
+              93.23
+            ],
+            "recall": [
+              16.48,
+              27.39
+            ],
+            "f1": [
+              27.87,
+              42.25
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 92.05,
+              "recall": 23.89,
+              "f1": 37.93,
+              "tp": 8567,
+              "fp": 740,
+              "fn": 27293
+            },
+            "small_lt6": {
+              "precision": 88.44,
+              "recall": 15.41,
+              "f1": 26.25,
+              "tp": 2050,
+              "fp": 268,
+              "fn": 11252
+            },
+            "large_gt8": {
+              "precision": 98.78,
+              "recall": 85.26,
+              "f1": 91.53,
+              "tp": 162,
+              "fp": 2,
+              "fn": 28
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 87.42,
+          "recall": 25.81,
+          "f1": 39.85,
+          "tp": 7096,
+          "fp": 1021,
+          "fn": 20398,
+          "bootstrap_95ci": {
+            "precision": [
+              83.72,
+              90.26
+            ],
+            "recall": [
+              22.49,
+              28.88
+            ],
+            "f1": [
+              35.63,
+              43.49
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 88.85,
+              "recall": 35.28,
+              "f1": 50.5,
+              "tp": 4978,
+              "fp": 625,
+              "fn": 9132
+            },
+            "strong": {
+              "precision": 69.05,
+              "recall": 1.71,
+              "f1": 3.33,
+              "tp": 116,
+              "fp": 52,
+              "fn": 6687
+            },
+            "weak": {
+              "precision": 85.34,
+              "recall": 30.42,
+              "f1": 44.85,
+              "tp": 2002,
+              "fp": 344,
+              "fn": 4579
+            }
+          }
+        }
+      },
+      "100": {
+        "best_val_epoch": 15,
+        "best_val_f1": 98.46,
+        "dsbi_test": {
+          "precision": 97.54,
+          "recall": 99.72,
+          "f1": 98.62,
+          "tp": 22564,
+          "fp": 568,
+          "fn": 63,
+          "strata": {
+            "normal": {
+              "precision": 97.54,
+              "recall": 99.72,
+              "f1": 98.62,
+              "tp": 22564,
+              "fp": 568,
+              "fn": 63
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 90.21,
+          "recall": 46.53,
+          "f1": 61.4,
+          "tp": 25084,
+          "fp": 2722,
+          "fn": 28821,
+          "bootstrap_95ci": {
+            "precision": [
+              88.88,
+              91.44
+            ],
+            "recall": [
+              42.24,
+              50.98
+            ],
+            "f1": [
+              57.56,
+              65.13
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 89.88,
+              "recall": 47.97,
+              "f1": 62.55,
+              "tp": 20853,
+              "fp": 2347,
+              "fn": 22622
+            },
+            "small_lt6": {
+              "precision": 91.86,
+              "recall": 40.57,
+              "f1": 56.28,
+              "tp": 4231,
+              "fp": 375,
+              "fn": 6199
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 92.14,
+          "recall": 24.03,
+          "f1": 38.12,
+          "tp": 11859,
+          "fp": 1012,
+          "fn": 37493,
+          "bootstrap_95ci": {
+            "precision": [
+              89.65,
+              94.09
+            ],
+            "recall": [
+              17.24,
+              31.02
+            ],
+            "f1": [
+              28.95,
+              46.54
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 92.51,
+              "recall": 26.15,
+              "f1": 40.78,
+              "tp": 9379,
+              "fp": 759,
+              "fn": 26481
+            },
+            "small_lt6": {
+              "precision": 90.35,
+              "recall": 17.25,
+              "f1": 28.97,
+              "tp": 2295,
+              "fp": 245,
+              "fn": 11007
+            },
+            "large_gt8": {
+              "precision": 95.85,
+              "recall": 97.37,
+              "f1": 96.61,
+              "tp": 185,
+              "fp": 8,
+              "fn": 5
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 90.87,
+          "recall": 32.96,
+          "f1": 48.38,
+          "tp": 9063,
+          "fp": 911,
+          "fn": 18431,
+          "bootstrap_95ci": {
+            "precision": [
+              88.33,
+              92.71
+            ],
+            "recall": [
+              28.27,
+              37.21
+            ],
+            "f1": [
+              43.04,
+              52.96
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 91.64,
+              "recall": 46.46,
+              "f1": 61.66,
+              "tp": 6556,
+              "fp": 598,
+              "fn": 7554
+            },
+            "strong": {
+              "precision": 73.51,
+              "recall": 2.0,
+              "f1": 3.89,
+              "tp": 136,
+              "fp": 49,
+              "fn": 6667
+            },
+            "weak": {
+              "precision": 89.98,
+              "recall": 36.03,
+              "f1": 51.45,
+              "tp": 2371,
+              "fp": 264,
+              "fn": 4210
+            }
+          }
+        }
+      },
+      "2026": {
+        "best_val_epoch": 21,
+        "best_val_f1": 98.34,
+        "dsbi_test": {
+          "precision": 97.21,
+          "recall": 99.69,
+          "f1": 98.43,
+          "tp": 22556,
+          "fp": 648,
+          "fn": 71,
+          "strata": {
+            "normal": {
+              "precision": 97.21,
+              "recall": 99.69,
+              "f1": 98.43,
+              "tp": 22556,
+              "fp": 648,
+              "fn": 71
+            }
+          }
+        },
+        "angelina_books_43": {
+          "precision": 84.35,
+          "recall": 59.45,
+          "f1": 69.74,
+          "tp": 32047,
+          "fp": 5948,
+          "fn": 21858,
+          "bootstrap_95ci": {
+            "precision": [
+              82.13,
+              86.28
+            ],
+            "recall": [
+              56.55,
+              62.37
+            ],
+            "f1": [
+              67.89,
+              71.53
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 83.57,
+              "recall": 60.73,
+              "f1": 70.34,
+              "tp": 26403,
+              "fp": 5191,
+              "fn": 17072
+            },
+            "small_lt6": {
+              "precision": 88.17,
+              "recall": 54.11,
+              "f1": 67.07,
+              "tp": 5644,
+              "fp": 757,
+              "fn": 4786
+            }
+          }
+        },
+        "angelina_uploaded_50": {
+          "precision": 91.26,
+          "recall": 35.06,
+          "f1": 50.66,
+          "tp": 17301,
+          "fp": 1656,
+          "fn": 32051,
+          "bootstrap_95ci": {
+            "precision": [
+              87.88,
+              93.99
+            ],
+            "recall": [
+              27.05,
+              43.08
+            ],
+            "f1": [
+              41.73,
+              58.83
+            ]
+          },
+          "strata": {
+            "medium_6_8": {
+              "precision": 91.88,
+              "recall": 38.79,
+              "f1": 54.55,
+              "tp": 13910,
+              "fp": 1229,
+              "fn": 21950
+            },
+            "small_lt6": {
+              "precision": 88.45,
+              "recall": 24.07,
+              "f1": 37.84,
+              "tp": 3202,
+              "fp": 418,
+              "fn": 10100
+            },
+            "large_gt8": {
+              "precision": 95.45,
+              "recall": 99.47,
+              "f1": 97.42,
+              "tp": 189,
+              "fp": 9,
+              "fn": 1
+            }
+          }
+        },
+        "angelina_stress_493": {
+          "precision": 83.93,
+          "recall": 44.35,
+          "f1": 58.03,
+          "tp": 12194,
+          "fp": 2335,
+          "fn": 15300,
+          "bootstrap_95ci": {
+            "precision": [
+              81.23,
+              86.35
+            ],
+            "recall": [
+              39.91,
+              48.35
+            ],
+            "f1": [
+              53.94,
+              61.62
+            ]
+          },
+          "strata": {
+            "normal": {
+              "precision": 86.04,
+              "recall": 58.36,
+              "f1": 69.55,
+              "tp": 8235,
+              "fp": 1336,
+              "fn": 5875
+            },
+            "strong": {
+              "precision": 60.46,
+              "recall": 8.54,
+              "f1": 14.97,
+              "tp": 581,
+              "fp": 380,
+              "fn": 6222
+            },
+            "weak": {
+              "precision": 84.51,
+              "recall": 51.33,
+              "f1": 63.87,
+              "tp": 3378,
+              "fp": 619,
+              "fn": 3203
+            }
+          }
+        }
+      }
+    }
+  }
+}
